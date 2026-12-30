@@ -1,0 +1,501 @@
+id_cliente,profilo_simulato
+C0001,Inattivi
+C0002,Occasionali
+C0003,Inattivi
+C0004,Inattivi
+C0005,Molto attivi
+C0006,Alto valore
+C0007,Inattivi
+C0008,Inattivi
+C0009,Molto attivi
+C0010,Occasionali
+C0011,Occasionali
+C0012,Alto valore
+C0013,Recenti
+C0014,Inattivi
+C0015,Occasionali
+C0016,Occasionali
+C0017,Recenti
+C0018,Molto attivi
+C0019,Inattivi
+C0020,Recenti
+C0021,Inattivi
+C0022,Occasionali
+C0023,Alto valore
+C0024,Alto valore
+C0025,Inattivi
+C0026,Occasionali
+C0027,Occasionali
+C0028,Molto attivi
+C0029,Molto attivi
+C0030,Inattivi
+C0031,Inattivi
+C0032,Alto valore
+C0033,Occasionali
+C0034,Occasionali
+C0035,Occasionali
+C0036,Occasionali
+C0037,Molto attivi
+C0038,Occasionali
+C0039,Occasionali
+C0040,Inattivi
+C0041,Occasionali
+C0042,Inattivi
+C0043,Inattivi
+C0044,Occasionali
+C0045,Inattivi
+C0046,Inattivi
+C0047,Occasionali
+C0048,Occasionali
+C0049,Inattivi
+C0050,Molto attivi
+C0051,Occasionali
+C0052,Molto attivi
+C0053,Inattivi
+C0054,Inattivi
+C0055,Inattivi
+C0056,Inattivi
+C0057,Occasionali
+C0058,Recenti
+C0059,Molto attivi
+C0060,Molto attivi
+C0061,Inattivi
+C0062,Occasionali
+C0063,Recenti
+C0064,Inattivi
+C0065,Recenti
+C0066,Recenti
+C0067,Recenti
+C0068,Occasionali
+C0069,Molto attivi
+C0070,Occasionali
+C0071,Occasionali
+C0072,Occasionali
+C0073,Inattivi
+C0074,Occasionali
+C0075,Molto attivi
+C0076,Occasionali
+C0077,Occasionali
+C0078,Inattivi
+C0079,Recenti
+C0080,Inattivi
+C0081,Inattivi
+C0082,Occasionali
+C0083,Inattivi
+C0084,Molto attivi
+C0085,Molto attivi
+C0086,Molto attivi
+C0087,Inattivi
+C0088,Occasionali
+C0089,Molto attivi
+C0090,Recenti
+C0091,Molto attivi
+C0092,Inattivi
+C0093,Occasionali
+C0094,Occasionali
+C0095,Occasionali
+C0096,Recenti
+C0097,Occasionali
+C0098,Molto attivi
+C0099,Molto attivi
+C0100,Alto valore
+C0101,Alto valore
+C0102,Inattivi
+C0103,Occasionali
+C0104,Alto valore
+C0105,Inattivi
+C0106,Inattivi
+C0107,Occasionali
+C0108,Occasionali
+C0109,Molto attivi
+C0110,Alto valore
+C0111,Occasionali
+C0112,Occasionali
+C0113,Occasionali
+C0114,Recenti
+C0115,Molto attivi
+C0116,Inattivi
+C0117,Inattivi
+C0118,Inattivi
+C0119,Occasionali
+C0120,Recenti
+C0121,Recenti
+C0122,Recenti
+C0123,Molto attivi
+C0124,Occasionali
+C0125,Molto attivi
+C0126,Recenti
+C0127,Occasionali
+C0128,Molto attivi
+C0129,Molto attivi
+C0130,Recenti
+C0131,Molto attivi
+C0132,Alto valore
+C0133,Recenti
+C0134,Occasionali
+C0135,Recenti
+C0136,Molto attivi
+C0137,Alto valore
+C0138,Recenti
+C0139,Inattivi
+C0140,Molto attivi
+C0141,Recenti
+C0142,Recenti
+C0143,Alto valore
+C0144,Recenti
+C0145,Occasionali
+C0146,Occasionali
+C0147,Occasionali
+C0148,Recenti
+C0149,Occasionali
+C0150,Molto attivi
+C0151,Inattivi
+C0152,Alto valore
+C0153,Molto attivi
+C0154,Recenti
+C0155,Molto attivi
+C0156,Inattivi
+C0157,Occasionali
+C0158,Inattivi
+C0159,Inattivi
+C0160,Inattivi
+C0161,Molto attivi
+C0162,Alto valore
+C0163,Occasionali
+C0164,Molto attivi
+C0165,Recenti
+C0166,Occasionali
+C0167,Inattivi
+C0168,Inattivi
+C0169,Occasionali
+C0170,Alto valore
+C0171,Occasionali
+C0172,Recenti
+C0173,Occasionali
+C0174,Alto valore
+C0175,Molto attivi
+C0176,Molto attivi
+C0177,Occasionali
+C0178,Alto valore
+C0179,Alto valore
+C0180,Inattivi
+C0181,Alto valore
+C0182,Alto valore
+C0183,Recenti
+C0184,Occasionali
+C0185,Inattivi
+C0186,Inattivi
+C0187,Occasionali
+C0188,Molto attivi
+C0189,Inattivi
+C0190,Occasionali
+C0191,Alto valore
+C0192,Occasionali
+C0193,Molto attivi
+C0194,Inattivi
+C0195,Molto attivi
+C0196,Molto attivi
+C0197,Recenti
+C0198,Inattivi
+C0199,Occasionali
+C0200,Occasionali
+C0201,Inattivi
+C0202,Alto valore
+C0203,Recenti
+C0204,Molto attivi
+C0205,Molto attivi
+C0206,Occasionali
+C0207,Molto attivi
+C0208,Inattivi
+C0209,Molto attivi
+C0210,Recenti
+C0211,Inattivi
+C0212,Recenti
+C0213,Occasionali
+C0214,Inattivi
+C0215,Inattivi
+C0216,Inattivi
+C0217,Molto attivi
+C0218,Molto attivi
+C0219,Alto valore
+C0220,Occasionali
+C0221,Occasionali
+C0222,Recenti
+C0223,Inattivi
+C0224,Alto valore
+C0225,Occasionali
+C0226,Alto valore
+C0227,Molto attivi
+C0228,Recenti
+C0229,Recenti
+C0230,Molto attivi
+C0231,Molto attivi
+C0232,Occasionali
+C0233,Alto valore
+C0234,Recenti
+C0235,Alto valore
+C0236,Inattivi
+C0237,Occasionali
+C0238,Inattivi
+C0239,Molto attivi
+C0240,Molto attivi
+C0241,Inattivi
+C0242,Inattivi
+C0243,Occasionali
+C0244,Recenti
+C0245,Recenti
+C0246,Inattivi
+C0247,Recenti
+C0248,Occasionali
+C0249,Occasionali
+C0250,Occasionali
+C0251,Inattivi
+C0252,Inattivi
+C0253,Occasionali
+C0254,Occasionali
+C0255,Occasionali
+C0256,Inattivi
+C0257,Inattivi
+C0258,Molto attivi
+C0259,Molto attivi
+C0260,Recenti
+C0261,Molto attivi
+C0262,Inattivi
+C0263,Occasionali
+C0264,Molto attivi
+C0265,Alto valore
+C0266,Molto attivi
+C0267,Occasionali
+C0268,Molto attivi
+C0269,Molto attivi
+C0270,Molto attivi
+C0271,Molto attivi
+C0272,Molto attivi
+C0273,Molto attivi
+C0274,Recenti
+C0275,Inattivi
+C0276,Occasionali
+C0277,Occasionali
+C0278,Recenti
+C0279,Inattivi
+C0280,Inattivi
+C0281,Molto attivi
+C0282,Occasionali
+C0283,Occasionali
+C0284,Occasionali
+C0285,Recenti
+C0286,Occasionali
+C0287,Molto attivi
+C0288,Occasionali
+C0289,Recenti
+C0290,Molto attivi
+C0291,Inattivi
+C0292,Molto attivi
+C0293,Alto valore
+C0294,Molto attivi
+C0295,Inattivi
+C0296,Alto valore
+C0297,Alto valore
+C0298,Inattivi
+C0299,Inattivi
+C0300,Recenti
+C0301,Inattivi
+C0302,Molto attivi
+C0303,Recenti
+C0304,Recenti
+C0305,Inattivi
+C0306,Occasionali
+C0307,Occasionali
+C0308,Recenti
+C0309,Occasionali
+C0310,Molto attivi
+C0311,Occasionali
+C0312,Occasionali
+C0313,Occasionali
+C0314,Occasionali
+C0315,Occasionali
+C0316,Occasionali
+C0317,Occasionali
+C0318,Inattivi
+C0319,Occasionali
+C0320,Alto valore
+C0321,Alto valore
+C0322,Recenti
+C0323,Occasionali
+C0324,Recenti
+C0325,Inattivi
+C0326,Inattivi
+C0327,Inattivi
+C0328,Recenti
+C0329,Recenti
+C0330,Occasionali
+C0331,Inattivi
+C0332,Occasionali
+C0333,Inattivi
+C0334,Inattivi
+C0335,Molto attivi
+C0336,Recenti
+C0337,Molto attivi
+C0338,Inattivi
+C0339,Molto attivi
+C0340,Alto valore
+C0341,Molto attivi
+C0342,Alto valore
+C0343,Inattivi
+C0344,Recenti
+C0345,Inattivi
+C0346,Inattivi
+C0347,Alto valore
+C0348,Occasionali
+C0349,Recenti
+C0350,Molto attivi
+C0351,Recenti
+C0352,Molto attivi
+C0353,Recenti
+C0354,Recenti
+C0355,Occasionali
+C0356,Recenti
+C0357,Inattivi
+C0358,Inattivi
+C0359,Recenti
+C0360,Recenti
+C0361,Alto valore
+C0362,Molto attivi
+C0363,Molto attivi
+C0364,Molto attivi
+C0365,Inattivi
+C0366,Occasionali
+C0367,Inattivi
+C0368,Inattivi
+C0369,Occasionali
+C0370,Alto valore
+C0371,Inattivi
+C0372,Occasionali
+C0373,Occasionali
+C0374,Occasionali
+C0375,Molto attivi
+C0376,Molto attivi
+C0377,Alto valore
+C0378,Occasionali
+C0379,Occasionali
+C0380,Inattivi
+C0381,Recenti
+C0382,Alto valore
+C0383,Inattivi
+C0384,Occasionali
+C0385,Occasionali
+C0386,Alto valore
+C0387,Inattivi
+C0388,Alto valore
+C0389,Molto attivi
+C0390,Inattivi
+C0391,Recenti
+C0392,Molto attivi
+C0393,Recenti
+C0394,Inattivi
+C0395,Molto attivi
+C0396,Occasionali
+C0397,Inattivi
+C0398,Occasionali
+C0399,Occasionali
+C0400,Occasionali
+C0401,Occasionali
+C0402,Alto valore
+C0403,Inattivi
+C0404,Molto attivi
+C0405,Alto valore
+C0406,Inattivi
+C0407,Occasionali
+C0408,Inattivi
+C0409,Molto attivi
+C0410,Alto valore
+C0411,Inattivi
+C0412,Inattivi
+C0413,Molto attivi
+C0414,Alto valore
+C0415,Molto attivi
+C0416,Occasionali
+C0417,Molto attivi
+C0418,Inattivi
+C0419,Occasionali
+C0420,Alto valore
+C0421,Inattivi
+C0422,Molto attivi
+C0423,Molto attivi
+C0424,Molto attivi
+C0425,Recenti
+C0426,Inattivi
+C0427,Occasionali
+C0428,Inattivi
+C0429,Molto attivi
+C0430,Inattivi
+C0431,Alto valore
+C0432,Inattivi
+C0433,Inattivi
+C0434,Inattivi
+C0435,Molto attivi
+C0436,Occasionali
+C0437,Molto attivi
+C0438,Recenti
+C0439,Inattivi
+C0440,Recenti
+C0441,Inattivi
+C0442,Molto attivi
+C0443,Inattivi
+C0444,Occasionali
+C0445,Occasionali
+C0446,Inattivi
+C0447,Alto valore
+C0448,Recenti
+C0449,Molto attivi
+C0450,Recenti
+C0451,Molto attivi
+C0452,Alto valore
+C0453,Inattivi
+C0454,Molto attivi
+C0455,Molto attivi
+C0456,Occasionali
+C0457,Alto valore
+C0458,Occasionali
+C0459,Inattivi
+C0460,Recenti
+C0461,Recenti
+C0462,Molto attivi
+C0463,Alto valore
+C0464,Occasionali
+C0465,Recenti
+C0466,Inattivi
+C0467,Recenti
+C0468,Alto valore
+C0469,Molto attivi
+C0470,Recenti
+C0471,Occasionali
+C0472,Occasionali
+C0473,Molto attivi
+C0474,Molto attivi
+C0475,Occasionali
+C0476,Occasionali
+C0477,Occasionali
+C0478,Recenti
+C0479,Recenti
+C0480,Occasionali
+C0481,Occasionali
+C0482,Occasionali
+C0483,Recenti
+C0484,Occasionali
+C0485,Molto attivi
+C0486,Occasionali
+C0487,Occasionali
+C0488,Occasionali
+C0489,Recenti
+C0490,Recenti
+C0491,Inattivi
+C0492,Recenti
+C0493,Inattivi
+C0494,Occasionali
+C0495,Inattivi
+C0496,Recenti
+C0497,Occasionali
+C0498,Recenti
+C0499,Occasionali
+C0500,Recenti

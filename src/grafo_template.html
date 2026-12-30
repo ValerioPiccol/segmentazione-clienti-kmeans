@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-1: #ffffff;
+    --surface-2: #f6f6f6;
+    --border: #e3e3e3;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --edge: rgba(70, 70, 70, 0.16);
+  }
+  html, body { margin: 0; padding: 0; background: transparent; }
+  .viz-root {
+    position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: 10px;
+    background: var(--surface-1); font-family: "Source Sans Pro", system-ui, -apple-system, sans-serif;
+    color: var(--text-primary); user-select: none;
+  }
+  canvas { display: block; cursor: grab; }
+  canvas.dragging { cursor: grabbing; }
+  canvas.on-node { cursor: pointer; }
+  .panel {
+    position: absolute; background: rgba(255, 255, 255, 0.92); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-size: 13px; backdrop-filter: blur(4px);
+  }
+  .legend { top: 12px; left: 12px; }
+  .legend .title { font-weight: 600; margin-bottom: 4px; }
+  .legend .item {
+    display: flex; align-items: center; gap: 8px; padding: 3px 6px; margin: 0 -6px;
+    border-radius: 5px; cursor: pointer;
+  }
+  .legend .item:hover { background: var(--surface-2); }
+  .legend .item.off { opacity: 0.35; }
+  .legend .count { color: var(--text-secondary); margin-left: auto; padding-left: 10px;
+                   font-variant-numeric: tabular-nums; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1.5px #fff; }
+  .legend .note { color: var(--text-secondary); font-size: 12px; margin-top: 6px; }
+  .controls { top: 12px; right: 12px; display: flex; gap: 6px; padding: 6px; }
+  .controls button {
+    font: inherit; font-size: 13px; border: 1px solid var(--border); background: var(--surface-1);
+    color: var(--text-primary); border-radius: 6px; padding: 4px 10px; cursor: pointer;
+  }
+  .controls button:hover { background: var(--surface-2); }
+  .hint { bottom: 10px; left: 12px; color: var(--text-secondary); font-size: 12px; padding: 4px 8px; }
+  .tooltip {
+    position: absolute; pointer-events: none; display: none; min-width: 200px;
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); padding: 10px 12px; font-size: 13px;
+  }
+  .tooltip .head { display: flex; align-items: center; gap: 8px; font-weight: 600; margin-bottom: 6px; }
+  .tooltip .head .id { color: var(--text-secondary); font-weight: 400; margin-left: auto; }
+  .tooltip table { border-collapse: collapse; width: 100%; }
+  .tooltip td { padding: 1px 0; }
+  .tooltip td:first-child { color: var(--text-secondary); padding-right: 12px; }
+  .tooltip td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="viz-root" id="root">
+  <canvas id="c"></canvas>
+  <div class="panel legend" id="legend"></div>
+  <div class="panel controls">
+    <button id="btn-fit" title="Adatta il grafo alla finestra">Centra</button>
+    <button id="btn-physics" title="Ferma o riavvia la simulazione">Pausa</button>
+    <button id="btn-reset" title="Riparti dalla proiezione dei dati">Riavvia</button>
+    <button id="btn-shake" title="Parti da posizioni casuali: i gruppi si riformano da soli">Mescola</button>
+  </div>
+  <div class="panel hint">Trascina i nodi o lo sfondo · rotella per lo zoom · clic su un nodo per fissarne i vicini · clic sulla legenda per isolare un segmento</div>
+  <div class="tooltip" id="tip"></div>
+</div>
+<script>
+const DATA = __DATI__;
+const nodes = DATA.nodes, colors = DATA.colors;
+const N = nodes.length, H = DATA.height;
+const root = document.getElementById("root"), canvas = document.getElementById("c");
+const ctx = canvas.getContext("2d"), tip = document.getElementById("tip");
+const fmtEur = v => "€ " + v.toLocaleString("it-IT", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const colorOf = s => colors[s] || "#666666";
+
+// ---- Collegamenti e vicinato ------------------------------------------------
+const links = DATA.links
+  .filter(([a, b]) => !DATA.onlyInternal || nodes[a].seg === nodes[b].seg)
+  .map(([a, b]) => ({a, b, internal: nodes[a].seg === nodes[b].seg}));
+const neigh = nodes.map(() => new Set());
+links.forEach(l => { neigh[l.a].add(l.b); neigh[l.b].add(l.a); });
+const deg = neigh.map(s => Math.max(s.size, 1));
+
+// ---- Stato della simulazione ------------------------------------------------
+let rand = (s => () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296)(42);  // seme fisso
+const x = new Float64Array(N), y = new Float64Array(N), vx = new Float64Array(N), vy = new Float64Array(N);
+// fromPca: parte dalla proiezione PCA calcolata in Python; altrimenti posizioni casuali
+function scatter(fromPca) {
+  const R = Math.sqrt(N) * 14;
+  for (let i = 0; i < N; i++) {
+    if (fromPca) { x[i] = nodes[i].x0 + (rand() - 0.5) * 4; y[i] = nodes[i].y0 + (rand() - 0.5) * 4; }
+    else { const a = rand() * 2 * Math.PI, r = R * Math.sqrt(rand()); x[i] = r * Math.cos(a); y[i] = r * Math.sin(a); }
+    vx[i] = vy[i] = 0;
+  }
+}
+scatter(true);
+let alpha = 1, running = true, autoFit = true;
+const ALPHA_MIN = 0.004, ALPHA_DECAY = 0.0115, VELOCITY_DECAY = 0.6;
+const LINK_DIST = 18, CHARGE = 30, GRAVITY = 0.02, MAX_D2 = 90 * 90;
+
+function tick() {
+  // repulsione tra tutti i nodi (come cariche elettriche)
+  for (let i = 0; i < N; i++) {
+    for (let j = i + 1; j < N; j++) {
+      let dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy;
+      if (d2 > MAX_D2) continue;
+      if (d2 < 1) { dx = rand() - 0.5; dy = rand() - 0.5; d2 = 1; }
+      const f = CHARGE * alpha / d2;
+      vx[i] -= dx * f; vy[i] -= dy * f; vx[j] += dx * f; vy[j] += dy * f;
+    }
+  }
+  // attrazione lungo i collegamenti (molle)
+  for (const l of links) {
+    const dx = x[l.b] + vx[l.b] - x[l.a] - vx[l.a], dy = y[l.b] + vy[l.b] - y[l.a] - vy[l.a];
+    const d = Math.sqrt(dx * dx + dy * dy) || 1;
+    const k = (d - LINK_DIST) / d * alpha / Math.min(deg[l.a], deg[l.b]);
+    vx[l.b] -= dx * k; vy[l.b] -= dy * k; vx[l.a] += dx * k; vy[l.a] += dy * k;
+  }
+  // gravità verso il centro (tiene vicini i gruppi isolati)
+  for (let i = 0; i < N; i++) {
+    vx[i] -= x[i] * GRAVITY * alpha; vy[i] -= y[i] * GRAVITY * alpha;
+    if (i === dragNode) { vx[i] = vy[i] = 0; continue; }
+    vx[i] *= VELOCITY_DECAY; vy[i] *= VELOCITY_DECAY; x[i] += vx[i]; y[i] += vy[i];
+  }
+  alpha += (alphaTarget - alpha) * ALPHA_DECAY;
+}
+let alphaTarget = 0;
+
+// ---- Vista (zoom e spostamento) ---------------------------------------------
+let W = 0, scale = 1, tx = 0, ty = 0;
+const dpr = window.devicePixelRatio || 1;
+function resize() {
+  W = root.clientWidth;
+  canvas.width = W * dpr; canvas.height = H * dpr;
+  canvas.style.width = W + "px"; canvas.style.height = H + "px";
+}
+function fit() {
+  if (!N) return;
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (let i = 0; i < N; i++) { x0 = Math.min(x0, x[i]); x1 = Math.max(x1, x[i]); y0 = Math.min(y0, y[i]); y1 = Math.max(y1, y[i]); }
+  const pad = 60;
+  scale = Math.min((W - 2 * pad) / Math.max(x1 - x0, 1), (H - 2 * pad) / Math.max(y1 - y0, 1), 3);
+  tx = W / 2 - scale * (x0 + x1) / 2; ty = H / 2 - scale * (y0 + y1) / 2;
+}
+const toWorld = (sx, sy) => [(sx - tx) / scale, (sy - ty) / scale];
+
+// ---- Evidenziazione ---------------------------------------------------------
+let hover = -1, selected = -1, dragNode = -1;
+const segOff = new Set();
+function activeNode() { return hover >= 0 ? hover : selected; }
+function isLit(i) {
+  const a = activeNode();
+  if (a >= 0) return i === a || neigh[a].has(i);
+  return !segOff.has(nodes[i].seg);
+}
+
+// ---- Disegno ----------------------------------------------------------------
+function draw() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.setTransform(dpr * scale, 0, 0, dpr * scale, dpr * tx, dpr * ty);
+  const a = activeNode(), anyFocus = a >= 0 || segOff.size > 0;
+
+  // archi
+  ctx.lineWidth = 0.8 / scale;
+  ctx.strokeStyle = anyFocus ? "rgba(70,70,70,0.05)" : "rgba(70,70,70,0.16)";
+  ctx.beginPath();
+  for (const l of links) {
+    if (a >= 0 && (l.a === a || l.b === a)) continue;
+    if (a < 0 && segOff.size && isLit(l.a) && isLit(l.b)) continue;
+    ctx.moveTo(x[l.a], y[l.a]); ctx.lineTo(x[l.b], y[l.b]);
+  }
+  ctx.stroke();
+  if (anyFocus) {
+    ctx.lineWidth = (a >= 0 ? 1.6 : 0.9) / scale;
+    for (const l of links) {
+      const on = a >= 0 ? (l.a === a || l.b === a) : (isLit(l.a) && isLit(l.b));
+      if (!on) continue;
+      ctx.strokeStyle = a >= 0 ? colorOf(nodes[a].seg) : "rgba(70,70,70,0.22)";
+      ctx.beginPath(); ctx.moveTo(x[l.a], y[l.a]); ctx.lineTo(x[l.b], y[l.b]); ctx.stroke();
+    }
+  }
+
+  // nodi (prima quelli spenti, poi quelli accesi sopra)
+  for (const pass of [false, true]) {
+    for (let i = 0; i < N; i++) {
+      const lit = !anyFocus || isLit(i);
+      if (lit !== pass) continue;
+      const r = nodes[i].r / Math.sqrt(Math.max(scale, 0.4)) * (i === a ? 1.5 : 1);
+      ctx.globalAlpha = lit ? 1 : 0.13;
+      ctx.beginPath(); ctx.arc(x[i], y[i], r, 0, 2 * Math.PI);
+      ctx.fillStyle = colorOf(nodes[i].seg); ctx.fill();
+      ctx.lineWidth = (i === a ? 2.5 : 1.5) / scale;
+      ctx.strokeStyle = i === a ? "#191919" : "#ffffff"; ctx.stroke();
+    }
+  }
+  ctx.globalAlpha = 1;
+
+  // etichette dei nodi quando si ingrandisce (come in Obsidian)
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.textAlign = "center"; ctx.textBaseline = "top";
+  if (scale > 2.2 || a >= 0) {
+    ctx.font = "11px Source Sans Pro, system-ui, sans-serif"; ctx.fillStyle = "#666666";
+    for (let i = 0; i < N; i++) {
+      if (scale <= 2.2 && !(a >= 0 && isLit(i))) continue;
+      if (anyFocus && !isLit(i)) continue;
+      const sx = x[i] * scale + tx, sy = y[i] * scale + ty;
+      if (sx < -20 || sx > W + 20 || sy < -20 || sy > H + 20) continue;
+      ctx.fillText(nodes[i].id, sx, sy + nodes[i].r * Math.sqrt(Math.max(scale, 0.4)) / 1.2 + 4);
+    }
+  }
+
+  // nome del segmento al centro di ciascun gruppo
+  if (a < 0) {
+    const acc = {};
+    for (let i = 0; i < N; i++) {
+      const s = nodes[i].seg; if (segOff.has(s)) continue;
+      (acc[s] = acc[s] || [0, 0, 0]); acc[s][0] += x[i]; acc[s][1] += y[i]; acc[s][2]++;
+    }
+    ctx.font = "600 15px Source Sans Pro, system-ui, sans-serif"; ctx.textBaseline = "middle";
+    ctx.lineJoin = "round";
+    for (const [s, [sx, sy, n]] of Object.entries(acc)) {
+      const px = sx / n * scale + tx, py = sy / n * scale + ty;
+      ctx.lineWidth = 5; ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.strokeText(s, px, py);
+      ctx.fillStyle = "#191919"; ctx.fillText(s, px, py);
+    }
+  }
+}
+
+// ---- Ciclo di animazione ----------------------------------------------------
+function frame() {
+  if (running && (alpha > ALPHA_MIN || alphaTarget > 0)) {
+    tick(); tick();
+    if (autoFit) fit();
+  }
+  draw();
+  requestAnimationFrame(frame);
+}
+
+// ---- Interazione ------------------------------------------------------------
+function nodeAt(sx, sy) {
+  const [wx, wy] = toWorld(sx, sy);
+  let best = -1, bestD = Infinity;
+  for (let i = 0; i < N; i++) {
+    const d = Math.hypot(x[i] - wx, y[i] - wy) * scale;
+    const hit = nodes[i].r * Math.sqrt(Math.max(scale, 0.4)) + 5;  // area cliccabile più grande del nodo
+    if (d < hit && d < bestD) { best = i; bestD = d; }
+  }
+  return best;
+}
+function showTip(i, sx, sy) {
+  if (i < 0) { tip.style.display = "none"; return; }
+  const n = nodes[i];
+  tip.innerHTML = `<div class="head"><span class="dot" style="background:${colorOf(n.seg)}"></span>${n.seg}<span class="id">${n.id}</span></div>
+    <table>
+      <tr><td>Zona</td><td>${n.zona}</td></tr>
+      <tr><td>Categoria</td><td>${n.cat}</td></tr>
+      <tr><td>Richieste</td><td>${n.nr}</td></tr>
+      <tr><td>Importo medio</td><td>${fmtEur(n.im)}</td></tr>
+      <tr><td>Spesa totale</td><td>${fmtEur(n.tot)}</td></tr>
+      <tr><td>Ultima richiesta</td><td>${n.gu} giorni fa</td></tr>
+      <tr><td>Cliente da</td><td>${n.an} giorni</td></tr>
+      <tr><td>Clienti simili collegati</td><td>${neigh[i].size}</td></tr>
+    </table>`;
+  tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(sx + 16, W - w - 8) + "px";
+  tip.style.top = Math.max(8, Math.min(sy + 16, H - h - 8)) + "px";
+}
+
+let down = null;
+canvas.addEventListener("mousedown", e => {
+  const i = nodeAt(e.offsetX, e.offsetY);
+  down = {sx: e.offsetX, sy: e.offsetY, tx, ty, node: i, moved: false};
+  if (i >= 0) { dragNode = i; alphaTarget = 0.25; if (alpha < 0.25) alpha = 0.25; }
+  canvas.classList.add("dragging");
+});
+window.addEventListener("mousemove", e => {
+  const r = canvas.getBoundingClientRect(), sx = e.clientX - r.left, sy = e.clientY - r.top;
+  if (down) {
+    if (Math.hypot(sx - down.sx, sy - down.sy) > 3) down.moved = true;
+    if (down.node >= 0) { [x[down.node], y[down.node]] = toWorld(sx, sy); }
+    else if (down.moved) { tx = down.tx + sx - down.sx; ty = down.ty + sy - down.sy; autoFit = false; }
+    showTip(-1);
+    return;
+  }
+  const inside = sx >= 0 && sy >= 0 && sx <= W && sy <= H;
+  hover = inside ? nodeAt(sx, sy) : -1;
+  canvas.classList.toggle("on-node", hover >= 0);
+  showTip(hover, sx, sy);
+});
+window.addEventListener("mouseup", () => {
+  if (!down) return;
+  if (!down.moved) selected = down.node >= 0 && down.node !== selected ? down.node : -1;
+  if (down.node >= 0 && down.moved) autoFit = false;
+  dragNode = -1; alphaTarget = 0; down = null;
+  canvas.classList.remove("dragging");
+});
+canvas.addEventListener("mouseleave", () => { if (!down) { hover = -1; showTip(-1); } });
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  const f = Math.exp(-e.deltaY * 0.0015), ns = Math.min(Math.max(scale * f, 0.15), 12);
+  tx = e.offsetX - (e.offsetX - tx) * ns / scale; ty = e.offsetY - (e.offsetY - ty) * ns / scale;
+  scale = ns; autoFit = false;
+}, {passive: false});
+
+document.getElementById("btn-fit").onclick = () => { fit(); };
+const btnPhys = document.getElementById("btn-physics");
+btnPhys.onclick = () => {
+  running = !running;
+  if (running && alpha < 0.1) alpha = 0.1;
+  btnPhys.textContent = running ? "Pausa" : "Riprendi";
+};
+function restart(fromPca) { scatter(fromPca); alpha = 1; autoFit = true; running = true; btnPhys.textContent = "Pausa"; }
+document.getElementById("btn-reset").onclick = () => restart(true);
+document.getElementById("btn-shake").onclick = () => restart(false);
+
+// ---- Legenda ----------------------------------------------------------------
+const counts = {};
+nodes.forEach(n => counts[n.seg] = (counts[n.seg] || 0) + 1);
+const legend = document.getElementById("legend");
+legend.innerHTML = `<div class="title">Segmenti</div>` +
+  Object.keys(colors).filter(s => counts[s]).map(s =>
+    `<div class="item" data-seg="${s}"><span class="dot" style="background:${colorOf(s)}"></span>${s}<span class="count">${counts[s]}</span></div>`
+  ).join("") +
+  `<div class="note">${N} clienti · ${links.length} collegamenti</div>`;
+legend.querySelectorAll(".item").forEach(el => el.onclick = () => {
+  const s = el.dataset.seg, all = Object.keys(counts);
+  // primo clic: isola il segmento; clic successivi: aggiungi/togli
+  if (segOff.size === 0) all.filter(t => t !== s).forEach(t => segOff.add(t));
+  else if (segOff.has(s)) segOff.delete(s); else segOff.add(s);
+  if (segOff.size === all.length) segOff.clear();
+  legend.querySelectorAll(".item").forEach(e => e.classList.toggle("off", segOff.has(e.dataset.seg)));
+  selected = -1;
+});
+
+window.addEventListener("resize", () => { resize(); if (autoFit) fit(); });
+resize(); fit(); requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+id_cliente,data_iscrizione,zona,num_richieste,importo_totale,giorni_ultima_richiesta,categoria_preferita
+N001,2026-02-10,Nord-Ovest,22,990.00,3,Pulizie casa
+N002,2026-12-15,Centro,1,45.00,4,Assistenza informatica
+N003,2026-03-01,Sud,2,80.00,240,Giardinaggio
+N004,2026-05-20,Nord-Est,4,560.00,25,Piccole riparazioni
+N005,2026-06-01,Isole,5,210.00,30,Lavanderia a domicilio

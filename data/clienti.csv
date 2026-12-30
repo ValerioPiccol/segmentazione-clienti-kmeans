@@ -1,0 +1,506 @@
+id_cliente,data_iscrizione,zona,num_richieste,importo_totale,giorni_ultima_richiesta,categoria_preferita
+C0001,2026-02-01,Sud,5,246.84,268,Assistenza informatica
+C0002,2026-04-12,Nord-Est,5,158.96,14,Assistenza informatica
+C0003,2026-02-17,Isole,1,43.12,150,Piccole riparazioni
+C0004,2026-04-01,Nord-Ovest,3,128.31,274,Giardinaggio
+C0005,2026-02-22,Centro,17,858.32,6,Lavanderia a domicilio
+C0006,2026-09-01,Nord-Est,3,356.53,51,Pulizie casa
+C0007,2026-03-27,Nord-Ovest,1,29.78,214,Lavanderia a domicilio
+C0008,2026-05-14,Sud,2,49.85,178,Pulizie casa
+C0009,2026-02-01,Nord-Est,26,919.17,8,
+C0010,2026-04-29,Isole,11,453.91,33,Pulizie casa
+C0011,2026-05-23,Nord-Est,3,101.16,36,Lavanderia a domicilio
+C0012,2026-09-19,Centro,1,119.39,38,Piccole riparazioni
+C0013,2026-11-28,Isole,2,30.66,20,Lavanderia a domicilio
+C0014,2026-03-04,Centro,2,80.14,277,Piccole riparazioni
+C0015,2026-07-07,Nord-Est,5,188.9,49,Pulizie casa
+C0016,2026-04-01,Nord-Ovest,9,562.15,50,Piccole riparazioni
+C0017,2026-11-18,Sud,5,287.47,14,Pulizie casa
+C0018,2026-04-30,Sud,18,756.13,0,Pulizie casa
+C0019,2026-03-06,Centro,2,48.07,254,Lavanderia a domicilio
+C0020,2026-12-09,Nord-Ovest,1,21.2,8,Lavanderia a domicilio
+C0021,2026-02-23,Isole,4,177.27,188,Pulizie casa
+C0022,2026-04-05,Nord-Est,6,272.95,39,Pulizie casa
+C0023,2026-01-12,Nord-Ovest,12,1327.61,40,Giardinaggio
+C0024,2026-08-02,Nord-Est,3,363.99,23,Assistenza informatica
+C0025,2026-01-23,Isole,6,203.29,215,Pulizie casa
+C0026,2026-04-21,Nord-Ovest,3,70.54,31,Pulizie casa
+C0027,2026-03-09,Nord-Ovest,4,131.63,29,Pulizie casa
+C0028,2026-01-05,Sud,24,1372.89,3,Pulizie casa
+C0029,2026-06-30,Sud,13,740.69,0,Pulizie casa
+C0030,2026-03-29,Centro,1,33.98,277,Piccole riparazioni
+C0031,2026-04-20,Nord-Ovest,2,97.75,165,Giardinaggio
+C0032,2026-05-01,Nord-Ovest,2,365.84,7,Piccole riparazioni
+C0033,2026-05-06,Nord-Ovest,4,184.32,36,Lavanderia a domicilio
+C0034,2026-03-27,Nord-Ovest,11,722.66,42,
+C0035,2026-04-04,Centro,2,140.69,13,Assistenza informatica
+C0036,2026-04-11,Nord-Ovest,5,174.37,24,Giardinaggio
+C0037,2026-01-17,Nord-Ovest,32,1626.99,0,Assistenza informatica
+C0038,2026-06-30,Sud,3,188.83,35,Giardinaggio
+C0039,2026-04-08,Nord-Est,10,492.15,21,Assistenza informatica
+C0040,2026-01-10,Nord-Ovest,3,70.75,138,Lavanderia a domicilio
+C0041,2026-03-22,Sud,11,267.91,45,Lavanderia a domicilio
+C0042,2026-03-24,Centro,2,53.68,140,Lavanderia a domicilio
+C0043,2026-01-12,Isole,3,188.82,298,Piccole riparazioni
+C0044,2026-06-18,Nord-Est,3,,30,Pulizie casa
+C0045,2026-06-11,Nord-Ovest,1,42.69,203,Assistenza informatica
+C0046,2026-03-28,Nord-Ovest,1,43.19,160,Giardinaggio
+C0047,2026-10-01,Sud,3,155.0,30,Piccole riparazioni
+C0048,2026-07-31,Nord-Ovest,5,245.09,46,Piccole riparazioni
+C0049,2026-01-31,Sud,2,91.39,290,Piccole riparazioni
+C0050,2026-05-15,Sud,20,1058.23,7,Pulizie casa
+C0051,2026-09-26,Nord-Ovest,2,42.73,42,Lavanderia a domicilio
+C0052,2026-06-26,Centro,10,534.11,11,Piccole riparazioni
+C0053,2026-05-23,Nord-Ovest,2,61.74,222,Piccole riparazioni
+C0054,2026-06-08,Nord-Est,3,145.39,206,Giardinaggio
+C0055,2026-04-16,Centro,2,57.48,146,Lavanderia a domicilio
+C0056,2026-01-07,Nord-Est,1,40.06,161,Pulizie casa
+C0057,2026-03-23,Nord-Ovest,8,175.88,35,Lavanderia a domicilio
+C0058,2026-11-18,Centro,4,87.17,7,Lavanderia a domicilio
+C0059,2026-02-22,Centro,13,581.41,0,Pulizie casa
+C0060,2026-04-19,Centro,26,1151.47,5,Lavanderia a domicilio
+C0061,2026-02-26,Nord-Ovest,3,143.96,240,Giardinaggio
+C0062,2026-03-08,Nord-Est,14,563.5,29,Giardinaggio
+C0063,2026-12-09,Centro,1,47.29,9,Pulizie casa
+C0064,2026-02-14,Sud,1,70.85,253,Piccole riparazioni
+C0065,2026-11-18,Nord-Ovest,1,37.35,18,Pulizie casa
+C0066,2026-12-16,Isole,2,54.31,5,Giardinaggio
+C0067,2026-12-03,Isole,1,59.74,12,Giardinaggio
+C0068,2026-06-15,Nord-Est,2,75.24,27,Lavanderia a domicilio
+C0069,2026-06-27,Centro,18,1183.2,12,Giardinaggio
+C0070,2026-04-14,Nord-Est,12,732.25,25,Piccole riparazioni
+C0071,2026-08-03,Sud,3,183.53,20,Piccole riparazioni
+C0072,2026-08-14,Centro,4,233.63,17,Pulizie casa
+C0073,2026-01-21,Sud,2,84.9,307,Assistenza informatica
+C0074,2026-08-16,Nord-Est,2,94.08,37,
+C0074,2026-08-16,Nord-Est,2,94.08,37,
+C0075,2026-06-01,Nord-Est,9,412.5,8,Lavanderia a domicilio
+C0076,2026-08-26,Sud,1,65.05,28,Piccole riparazioni
+C0077,2026-03-25,Nord-Ovest,8,366.91,44,Pulizie casa
+C0078,2026-03-22,Nord-Ovest,1,46.57,130,Piccole riparazioni
+C0079,2026-12-14,Sud,1,23.68,13,Pulizie casa
+C0080,2026-03-15,Nord-Ovest,1,68.17,228,Piccole riparazioni
+C0081,2026-04-21,Sud,3,129.38,254,Piccole riparazioni
+C0082,2026-03-14,Nord-Est,6,345.03,16,Giardinaggio
+C0083,2026-05-15,Centro,3,123.02,230,Giardinaggio
+C0084,2026-08-02,Nord-Ovest,11,333.45,7,Lavanderia a domicilio
+C0085,2026-01-15,Sud,25,,7,Piccole riparazioni
+C0086,2026-05-21,Centro,15,595.2,7,Giardinaggio
+C0087,2026-03-01,Sud,1,26.94,256,Pulizie casa
+C0088,2026-04-22,Nord-Ovest,5,342.83,37,Pulizie casa
+C0089,2026-05-31,Nord-Ovest,12,510.08,8,Pulizie casa
+C0090,2026-12-25,Nord-Est,1,41.74,2,Piccole riparazioni
+C0091,2026-05-22,Nord-Ovest,17,477.88,3,Lavanderia a domicilio
+C0092,2026-02-10,Sud,2,52.61,141,Lavanderia a domicilio
+C0093,2026-05-09,Nord-Est,6,190.33,32,Pulizie casa
+C0094,2026-06-12,Sud,5,309.54,31,Pulizie casa
+C0095,2026-09-26,Isole,2,87.14,34,Giardinaggio
+C0096,2026-11-27,Centro,1,,8,Giardinaggio
+C0097,2026-07-21,Nord-Est,3,161.76,33,Pulizie casa
+C0098,2026-01-30,Isole,25,973.66,2,Pulizie casa
+C0099,2026-06-25,Isole,16,489.5,7,Lavanderia a domicilio
+C0100,2026-01-24,Nord-Ovest,1,144.84,37,Giardinaggio
+C0101,2026-07-22,Sud,3,272.4,46,Assistenza informatica
+C0102,2026-01-02,Centro,2,,194,Assistenza informatica
+C0103,2026-08-13,Nord-Est,5,244.86,49,Pulizie casa
+C0104,2026-08-19,Sud,4,731.23,36,Piccole riparazioni
+C0105,2026-06-03,Centro,2,60.29,177,Giardinaggio
+C0105,2026-06-03,Centro,2,60.29,177,Giardinaggio
+C0106,2026-03-11,Nord-Ovest,3,141.06,152,Giardinaggio
+C0107,2026-06-30,Sud,2,62.91,17,Lavanderia a domicilio
+C0108,2026-07-07,Centro,4,243.73,50,Piccole riparazioni
+C0109,2026-05-16,Sud,27,1140.64,12,Lavanderia a domicilio
+C0110,2026-07-06,Centro,3,426.41,7,Assistenza informatica
+C0111,2026-09-18,Nord-Ovest,3,109.41,47,Lavanderia a domicilio
+C0112,2026-06-16,Centro,8,424.72,23,Assistenza informatica
+C0113,2026-03-13,Isole,8,293.97,47,Assistenza informatica
+C0114,2026-11-23,Isole,1,25.06,12,Pulizie casa
+C0115,2026-02-09,Centro,13,539.69,2,Pulizie casa
+C0116,2026-04-15,Sud,2,145.98,260,Assistenza informatica
+C0117,2026-03-03,Isole,1,63.36,303,Piccole riparazioni
+C0118,2026-01-25,Nord-Est,3,104.39,196,Giardinaggio
+C0119,2026-04-15,Nord-Est,5,236.51,20,Giardinaggio
+C0120,2026-12-17,Nord-Ovest,1,44.04,14,Piccole riparazioni
+C0121,2026-11-27,Isole,1,49.46,12,Giardinaggio
+C0122,2026-12-28,Centro,1,45.44,3,Pulizie casa
+C0123,2026-02-24,Nord-Est,21,721.79,10,Lavanderia a domicilio
+C0124,2026-07-03,Nord-Ovest,8,379.86,37,Assistenza informatica
+C0125,2026-05-15,Nord-Ovest,14,426.63,8,Lavanderia a domicilio
+C0126,2026-12-12,Nord-Ovest,1,53.44,6,Assistenza informatica
+C0127,2026-04-27,Nord-Ovest,4,147.79,25,Giardinaggio
+C0128,2026-05-05,Sud,21,525.15,6,Lavanderia a domicilio
+C0129,2026-06-05,Nord-Ovest,13,918.92,3,Piccole riparazioni
+C0130,2026-11-19,Nord-Est,1,45.87,15,Pulizie casa
+C0131,2026-01-31,Centro,20,932.87,4,Lavanderia a domicilio
+C0132,2026-10-25,Nord-Est,5,551.02,53,Pulizie casa
+C0133,2026-12-08,Nord-Ovest,1,34.38,10,Giardinaggio
+C0134,2026-05-05,Nord-Ovest,11,663.02,20,Piccole riparazioni
+C0135,2026-11-26,Sud,3,145.53,1,Pulizie casa
+C0136,2026-01-05,Nord-Ovest,34,1347.71,3,Assistenza informatica
+C0137,2026-01-13,Nord-Ovest,10,760.31,20,Giardinaggio
+C0138,2026-12-20,Nord-Est,1,36.91,4,Assistenza informatica
+C0139,2026-04-20,Nord-Est,1,33.91,255,Pulizie casa
+C0140,2026-02-25,Nord-Est,24,902.99,11,Lavanderia a domicilio
+C0141,2026-12-18,Nord-Ovest,1,43.4,13,Assistenza informatica
+C0142,2026-12-11,Nord-Ovest,1,56.17,9,Pulizie casa
+C0143,2026-09-04,Isole,3,457.4,49,Piccole riparazioni
+C0144,2026-12-06,Nord-Ovest,1,47.71,8,Assistenza informatica
+C0145,2026-09-15,Sud,5,230.64,18,Pulizie casa
+C0146,2026-06-10,Nord-Ovest,9,227.39,23,Assistenza informatica
+C0147,2026-03-08,Centro,10,297.56,21,Assistenza informatica
+C0148,2026-11-23,Nord-Ovest,2,140.08,19,Piccole riparazioni
+C0149,2026-05-29,Nord-Ovest,9,362.55,28,Giardinaggio
+C0150,2026-04-28,Nord-Est,21,1116.79,2,Piccole riparazioni
+C0151,2026-01-30,Nord-Ovest,1,61.45,293,Piccole riparazioni
+C0152,2026-07-15,Nord-Ovest,5,1145.2,46,Assistenza informatica
+C0153,2026-05-08,Centro,27,797.12,0,Assistenza informatica
+C0154,2026-12-24,Sud,1,59.43,7,Giardinaggio
+C0155,2026-02-05,Sud,22,819.81,10,Pulizie casa
+C0156,2026-02-23,Nord-Ovest,1,64.19,305,Piccole riparazioni
+C0156,2026-02-23,Nord-Ovest,1,64.19,305,Piccole riparazioni
+C0157,2026-07-14,Sud,2,80.95,14,Assistenza informatica
+C0158,2026-06-08,Nord-Ovest,4,140.35,206,Piccole riparazioni
+C0159,2026-04-06,Nord-Est,1,56.07,269,Piccole riparazioni
+C0160,2026-01-08,Centro,2,123.51,257,Piccole riparazioni
+C0161,2026-03-17,Centro,18,1011.08,11,Pulizie casa
+C0162,2026-06-19,Nord-Ovest,5,721.02,39,Piccole riparazioni
+C0163,2026-03-06,Nord-Est,12,678.7,20,Assistenza informatica
+C0164,2026-03-13,Nord-Est,29,2387.86,6,Piccole riparazioni
+C0165,2026-12-03,Nord-Est,1,39.92,3,Pulizie casa
+C0166,2026-07-17,Nord-Ovest,2,72.96,42,Pulizie casa
+C0167,2026-04-09,Sud,2,51.72,245,Assistenza informatica
+C0168,2026-01-10,Centro,4,206.19,220,Piccole riparazioni
+C0169,2026-04-27,Centro,14,847.89,50,Piccole riparazioni
+C0170,2026-09-09,Nord-Ovest,3,449.73,33,Piccole riparazioni
+C0171,2026-06-12,Centro,4,186.04,45,Piccole riparazioni
+C0172,2026-11-20,Nord-Ovest,1,33.65,5,Pulizie casa
+C0173,2026-09-28,Nord-Ovest,1,41.63,45,Piccole riparazioni
+C0174,2026-06-17,Centro,1,177.14,49,Piccole riparazioni
+C0175,2026-03-10,Isole,17,423.75,1,Lavanderia a domicilio
+C0176,2026-01-28,Nord-Ovest,21,671.29,6,Pulizie casa
+C0177,2026-09-10,Centro,1,58.37,25,Piccole riparazioni
+C0178,2026-04-23,Nord-Est,6,608.69,48,Piccole riparazioni
+C0179,2026-10-07,Nord-Ovest,4,378.54,14,Assistenza informatica
+C0180,2026-01-21,Centro,4,225.15,273,Assistenza informatica
+C0181,2026-06-08,Nord-Est,3,234.74,28,Assistenza informatica
+C0182,2026-03-26,Nord-Ovest,6,1048.78,33,Assistenza informatica
+C0183,2026-11-18,Nord-Ovest,2,66.9,18,Giardinaggio
+C0184,2026-09-12,Nord-Ovest,2,76.96,39,Giardinaggio
+C0185,2026-04-07,Sud,2,,215,Assistenza informatica
+C0186,2026-06-09,Nord-Ovest,2,45.33,205,Lavanderia a domicilio
+C0187,2026-08-06,Nord-Est,2,75.43,17,Pulizie casa
+C0188,2026-04-09,Centro,16,604.26,6,Assistenza informatica
+C0189,2026-02-09,Nord-Est,1,55.82,141,Piccole riparazioni
+C0190,2026-04-24,Nord-Ovest,4,178.53,43,Piccole riparazioni
+C0191,2026-10-03,Nord-Ovest,1,135.19,48,Giardinaggio
+C0192,2026-04-23,Nord-Ovest,6,433.75,42,Piccole riparazioni
+C0193,2026-07-18,Nord-Est,16,1556.9,5,Piccole riparazioni
+C0194,2026-06-11,Nord-Est,1,27.68,146,Lavanderia a domicilio
+C0195,2026-07-25,Nord-Ovest,11,498.38,1,Giardinaggio
+C0196,2026-01-26,Nord-Est,31,776.44,6,Pulizie casa
+C0197,2026-12-14,Nord-Est,1,47.09,11,Piccole riparazioni
+C0198,2026-03-14,Nord-Est,2,124.43,160,Piccole riparazioni
+C0199,2026-07-30,Nord-Ovest,4,88.81,39,
+C0200,2026-06-05,Centro,3,122.53,31,Assistenza informatica
+C0201,2026-05-21,Nord-Ovest,3,121.35,224,Giardinaggio
+C0202,2026-06-17,Nord-Ovest,2,161.8,39,Pulizie casa
+C0203,2026-12-14,Nord-Est,1,29.0,5,Pulizie casa
+C0204,2026-05-06,Nord-Ovest,15,793.15,5,Pulizie casa
+C0205,2026-06-02,Sud,15,809.33,9,Pulizie casa
+C0206,2026-05-01,Sud,9,527.22,44,Giardinaggio
+C0207,2026-02-26,Nord-Est,24,1214.52,10,Pulizie casa
+C0208,2026-01-25,Nord-Ovest,2,100.36,128,Piccole riparazioni
+C0209,2026-01-30,Nord-Ovest,23,1037.09,11,Giardinaggio
+C0210,2026-12-12,Nord-Est,1,45.62,10,Piccole riparazioni
+C0211,2026-03-27,Sud,5,269.98,279,Giardinaggio
+C0212,2026-12-15,Centro,1,55.05,12,Lavanderia a domicilio
+C0213,2026-07-14,Centro,3,142.62,40,Giardinaggio
+C0214,2026-04-13,Nord-Est,3,155.3,143,Giardinaggio
+C0215,2026-03-29,Isole,2,62.33,151,Lavanderia a domicilio
+C0216,2026-01-14,Nord-Est,3,113.2,137,Piccole riparazioni
+C0217,2026-05-29,Nord-Ovest,22,839.24,2,Lavanderia a domicilio
+C0218,2026-07-09,Sud,11,410.96,8,Pulizie casa
+C0219,2026-07-02,Nord-Est,3,355.36,54,Piccole riparazioni
+C0220,2026-06-10,Sud,4,190.84,21,Piccole riparazioni
+C0221,2026-09-29,Isole,5,332.64,26,
+C0222,2026-11-24,Sud,1,46.16,9,Giardinaggio
+C0223,2026-06-10,Nord-Ovest,4,127.01,204,Assistenza informatica
+C0224,2026-10-02,Nord-Est,2,228.39,36,Piccole riparazioni
+C0225,2026-05-07,Centro,4,296.98,39,Piccole riparazioni
+C0226,2026-05-07,Nord-Ovest,2,210.03,39,
+C0227,2026-01-10,Centro,25,1160.76,9,Piccole riparazioni
+C0228,2026-12-04,Nord-Est,3,148.58,9,Piccole riparazioni
+C0229,2026-12-22,Isole,1,27.73,6,Assistenza informatica
+C0230,2026-02-03,Isole,15,743.2,0,Pulizie casa
+C0231,2026-05-24,Nord-Est,12,1019.72,2,Piccole riparazioni
+C0232,2026-07-29,Nord-Ovest,4,130.14,44,Giardinaggio
+C0233,2026-04-03,Sud,6,610.41,8,Pulizie casa
+C0234,2026-11-27,Nord-Est,1,71.38,4,Assistenza informatica
+C0235,2026-02-03,Centro,7,1829.51,60,Piccole riparazioni
+C0236,2026-05-02,Nord-Ovest,1,27.22,212,Piccole riparazioni
+C0237,2026-04-15,Isole,6,257.39,46,Pulizie casa
+C0238,2026-05-01,Nord-Est,1,41.67,129,Giardinaggio
+C0239,2026-04-05,Centro,16,926.26,0,Pulizie casa
+C0240,2026-06-17,Nord-Est,18,1077.43,10,Giardinaggio
+C0241,2026-03-18,Centro,4,201.09,288,Pulizie casa
+C0242,2026-05-23,Nord-Ovest,1,36.93,133,Pulizie casa
+C0243,2026-08-31,Sud,2,94.53,47,Giardinaggio
+C0244,2026-11-20,Centro,1,37.74,15,Assistenza informatica
+C0245,2026-12-20,Nord-Ovest,1,26.95,11,Assistenza informatica
+C0246,2026-06-13,Centro,2,72.6,160,Pulizie casa
+C0247,2026-11-26,Centro,3,159.37,12,Giardinaggio
+C0248,2026-04-21,Centro,6,365.85,15,Assistenza informatica
+C0249,2026-03-14,Isole,7,497.85,35,
+C0250,2026-07-14,Sud,2,94.8,31,Assistenza informatica
+C0251,2026-02-02,Isole,2,126.72,281,Piccole riparazioni
+C0252,2026-01-12,Centro,3,119.33,297,Giardinaggio
+C0253,2026-04-22,Nord-Ovest,7,241.13,49,Piccole riparazioni
+C0254,2026-05-07,Centro,5,284.96,21,Giardinaggio
+C0255,2026-08-02,Centro,7,462.99,47,Pulizie casa
+C0256,2026-05-17,Nord-Est,1,44.89,228,Giardinaggio
+C0257,2026-03-21,Nord-Est,2,44.64,188,Lavanderia a domicilio
+C0258,2026-01-14,Nord-Ovest,26,793.51,3,Assistenza informatica
+C0259,2026-04-08,Sud,19,1262.45,9,Assistenza informatica
+C0260,2026-12-18,Centro,1,61.29,10,Pulizie casa
+C0261,2026-07-17,Nord-Ovest,12,989.29,12,Assistenza informatica
+C0262,2026-05-23,Nord-Ovest,1,67.1,222,Assistenza informatica
+C0263,2026-07-20,Sud,3,174.13,12,Piccole riparazioni
+C0264,2026-02-17,Nord-Est,16,358.39,8,Lavanderia a domicilio
+C0265,2026-01-20,Nord-Est,7,1185.78,57,Piccole riparazioni
+C0266,2026-05-30,Nord-Est,20,611.09,11,Lavanderia a domicilio
+C0267,2026-07-31,Nord-Ovest,9,552.58,19,Piccole riparazioni
+C0268,2026-01-02,Nord-Est,26,1510.09,1,Assistenza informatica
+C0269,2026-06-13,Sud,11,672.56,6,Pulizie casa
+C0270,2026-01-02,Sud,33,1577.46,7,Lavanderia a domicilio
+C0271,2026-08-02,Isole,10,273.54,8,
+C0272,2026-06-20,Nord-Est,15,1024.62,5,Pulizie casa
+C0273,2026-01-19,Nord-Ovest,21,671.78,5,Lavanderia a domicilio
+C0274,2026-11-27,Centro,2,65.38,12,Piccole riparazioni
+C0275,2026-05-08,Nord-Ovest,3,184.17,220,Assistenza informatica
+C0276,2026-09-14,Nord-Est,2,95.58,34,Giardinaggio
+C0277,2026-08-28,Sud,5,199.06,48,Pulizie casa
+C0278,2026-11-22,Nord-Est,1,34.64,14,Assistenza informatica
+C0279,2026-03-23,Nord-Ovest,1,79.48,283,Giardinaggio
+C0280,2026-04-26,Isole,1,49.14,170,Piccole riparazioni
+C0281,2026-05-09,Nord-Est,18,470.04,0,Lavanderia a domicilio
+C0282,2026-07-04,Nord-Est,5,324.48,18,Piccole riparazioni
+C0283,2026-06-08,Sud,5,314.39,22,Assistenza informatica
+C0284,2026-04-04,Sud,4,104.22,26,Pulizie casa
+C0285,2026-12-24,Centro,3,136.89,1,Assistenza informatica
+C0286,2026-04-27,Sud,3,156.74,47,Piccole riparazioni
+C0287,2026-02-09,Sud,18,721.64,12,Lavanderia a domicilio
+C0288,2026-05-28,Nord-Est,4,175.54,25,Pulizie casa
+C0289,2026-12-15,Nord-Est,1,36.69,4,Giardinaggio
+C0290,2026-04-10,Sud,20,758.11,10,Pulizie casa
+C0291,2026-04-20,Nord-Ovest,1,35.5,255,Giardinaggio
+C0292,2026-03-19,Sud,24,1104.96,4,Pulizie casa
+C0293,2026-08-30,Nord-Ovest,1,76.72,43,Pulizie casa
+C0294,2026-02-20,Nord-Ovest,22,1273.83,7,Pulizie casa
+C0295,2026-01-21,Nord-Est,5,303.63,312,Piccole riparazioni
+C0296,2026-09-01,Nord-Est,4,409.64,51,Pulizie casa
+C0297,2026-05-20,Nord-Est,4,507.37,29,Assistenza informatica
+C0298,2026-04-30,Nord-Est,4,233.96,206,Piccole riparazioni
+C0299,2026-02-22,Nord-Est,1,62.95,225,Piccole riparazioni
+C0300,2026-11-30,Nord-Ovest,1,28.5,11,Giardinaggio
+C0301,2026-04-04,Centro,1,44.47,170,Piccole riparazioni
+C0302,2026-04-10,Centro,14,932.84,0,Giardinaggio
+C0303,2026-12-14,Nord-Ovest,1,21.64,4,Lavanderia a domicilio
+C0304,2026-12-20,Isole,2,44.55,3,Lavanderia a domicilio
+C0305,2026-04-09,Isole,2,56.36,161,Lavanderia a domicilio
+C0306,2026-06-23,Nord-Est,6,352.74,26,Giardinaggio
+C0307,2026-07-25,Nord-Ovest,2,137.0,18,Assistenza informatica
+C0308,2026-11-21,Centro,1,53.89,3,Giardinaggio
+C0309,2026-06-24,Nord-Ovest,7,183.06,26,Pulizie casa
+C0310,2026-07-01,Nord-Est,10,530.01,12,Pulizie casa
+C0311,2026-09-06,Nord-Est,5,135.28,24,Lavanderia a domicilio
+C0312,2026-05-10,Isole,1,24.91,18,Lavanderia a domicilio
+C0313,2026-03-24,Nord-Ovest,6,295.77,15,Piccole riparazioni
+C0314,2026-08-08,Nord-Ovest,7,435.96,48,Pulizie casa
+C0315,2026-04-28,Centro,5,333.5,21,Piccole riparazioni
+C0316,2026-09-22,Nord-Ovest,3,,30,Assistenza informatica
+C0317,2026-08-04,Nord-Ovest,3,126.77,41,Pulizie casa
+C0318,2026-04-23,Nord-Est,3,,252,Lavanderia a domicilio
+C0319,2026-07-03,Centro,5,444.61,21,Piccole riparazioni
+C0320,2026-04-20,Nord-Ovest,5,655.9,26,Giardinaggio
+C0321,2026-05-10,Centro,11,1552.17,40,Giardinaggio
+C0322,2026-11-21,Centro,1,42.28,10,Pulizie casa
+C0323,2026-04-16,Sud,7,401.75,29,Pulizie casa
+C0324,2026-12-05,Nord-Ovest,2,119.93,15,Giardinaggio
+C0325,2026-05-06,Sud,1,39.33,164,Giardinaggio
+C0326,2026-03-17,Isole,2,31.91,183,Lavanderia a domicilio
+C0327,2026-05-24,Nord-Ovest,1,36.42,213,Pulizie casa
+C0328,2026-12-22,Centro,1,29.98,3,Lavanderia a domicilio
+C0329,2026-12-26,Isole,1,60.43,5,Giardinaggio
+C0330,2026-08-04,Nord-Ovest,5,253.94,23,Giardinaggio
+C0331,2026-02-27,Centro,2,60.17,152,Pulizie casa
+C0332,2026-08-10,Sud,4,225.56,17,Pulizie casa
+C0333,2026-03-12,Nord-Est,1,41.84,289,Assistenza informatica
+C0334,2026-03-08,Centro,1,44.03,154,Assistenza informatica
+C0335,2026-07-20,Nord-Est,16,,9,Pulizie casa
+C0336,2026-11-24,Nord-Ovest,1,55.07,2,Piccole riparazioni
+C0337,2026-02-16,Centro,36,1648.44,11,Lavanderia a domicilio
+C0338,2026-05-07,Centro,1,60.91,139,Giardinaggio
+C0339,2026-06-27,Nord-Ovest,12,800.68,9,Giardinaggio
+C0340,2026-02-26,Nord-Ovest,2,307.44,32,Assistenza informatica
+C0341,2026-04-02,Centro,15,605.97,3,Giardinaggio
+C0342,2026-03-15,Nord-Ovest,9,885.59,26,Pulizie casa
+C0343,2026-01-04,Nord-Ovest,4,137.15,139,Assistenza informatica
+C0344,2026-11-23,Centro,1,42.76,5,Assistenza informatica
+C0345,2026-05-14,Nord-Est,2,75.07,147,Giardinaggio
+C0346,2026-05-06,Isole,1,37.51,142,Pulizie casa
+C0347,2026-08-20,Nord-Est,5,975.34,20,Piccole riparazioni
+C0348,2026-08-04,Nord-Est,6,190.61,43,
+C0349,2026-12-17,Nord-Ovest,1,31.3,11,Pulizie casa
+C0350,2026-07-31,Isole,9,441.42,6,Pulizie casa
+C0351,2026-12-15,Sud,2,79.26,2,Assistenza informatica
+C0352,2026-06-26,Nord-Ovest,14,616.8,6,Pulizie casa
+C0353,2026-12-27,Centro,1,40.41,4,Pulizie casa
+C0354,2026-12-23,Centro,1,58.43,8,Piccole riparazioni
+C0355,2026-05-02,Nord-Ovest,6,140.35,34,Lavanderia a domicilio
+C0356,2026-11-21,Centro,1,35.75,20,Pulizie casa
+C0357,2026-04-23,Nord-Ovest,4,113.98,134,Pulizie casa
+C0358,2026-05-30,Sud,1,53.74,137,Piccole riparazioni
+C0359,2026-12-05,Nord-Ovest,1,,12,Assistenza informatica
+C0360,2026-12-26,Nord-Est,1,34.02,5,Pulizie casa
+C0361,2026-09-05,Nord-Ovest,4,558.54,24,Assistenza informatica
+C0362,2026-03-06,Nord-Est,24,1221.04,6,Giardinaggio
+C0362,2026-03-06,Nord-Est,24,1221.04,6,Giardinaggio
+C0363,2026-01-24,Nord-Est,18,509.83,0,Pulizie casa
+C0364,2026-04-04,Nord-Est,19,1390.03,7,Assistenza informatica
+C0365,2026-04-30,Nord-Ovest,2,82.78,237,Giardinaggio
+C0366,2026-07-16,Nord-Ovest,3,129.76,29,Giardinaggio
+C0367,2026-02-26,Centro,5,191.93,303,Piccole riparazioni
+C0368,2026-01-11,Nord-Ovest,2,108.45,309,Giardinaggio
+C0369,2026-08-11,Nord-Ovest,2,100.68,40,Giardinaggio
+C0370,2026-05-25,Nord-Est,7,938.85,51,Giardinaggio
+C0371,2026-03-18,Nord-Ovest,1,40.06,130,Giardinaggio
+C0372,2026-09-19,Nord-Ovest,3,144.19,45,Pulizie casa
+C0373,2026-04-01,Centro,8,430.73,46,Piccole riparazioni
+C0374,2026-07-28,Nord-Est,1,55.01,22,Piccole riparazioni
+C0375,2026-07-30,Centro,14,325.15,8,Lavanderia a domicilio
+C0375,2026-07-30,Centro,14,325.15,8,Lavanderia a domicilio
+C0376,2026-03-19,Sud,28,1504.66,0,Lavanderia a domicilio
+C0377,2026-07-18,Nord-Est,5,329.9,5,Lavanderia a domicilio
+C0378,2026-04-18,Sud,14,582.1,33,Pulizie casa
+C0379,2026-06-13,Centro,7,285.64,35,Pulizie casa
+C0380,2026-06-10,Isole,3,97.29,204,Lavanderia a domicilio
+C0381,2026-12-18,Sud,2,,13,Pulizie casa
+C0382,2026-05-24,Nord-Est,5,672.77,34,Piccole riparazioni
+C0383,2026-03-27,Centro,1,52.11,129,Giardinaggio
+C0384,2026-08-01,Centro,2,103.16,43,Piccole riparazioni
+C0385,2026-06-10,Centro,5,209.7,46,Lavanderia a domicilio
+C0386,2026-08-08,Nord-Est,5,878.86,24,Giardinaggio
+C0387,2026-06-02,Sud,2,69.71,212,Lavanderia a domicilio
+C0388,2026-08-25,Nord-Est,2,278.65,22,Piccole riparazioni
+C0389,2026-07-04,Sud,10,453.01,10,Pulizie casa
+C0390,2026-03-03,Nord-Est,5,283.12,200,Piccole riparazioni
+C0391,2026-12-19,Sud,1,52.34,12,Pulizie casa
+C0392,2026-02-25,Nord-Est,33,1560.38,11,Pulizie casa
+C0393,2026-11-16,Nord-Ovest,1,26.91,4,Pulizie casa
+C0394,2026-05-04,Centro,2,78.6,165,Lavanderia a domicilio
+C0395,2026-05-01,Nord-Ovest,13,552.17,4,Lavanderia a domicilio
+C0396,2026-05-02,Nord-Est,7,170.15,29,Lavanderia a domicilio
+C0397,2026-03-29,Sud,1,27.3,238,Assistenza informatica
+C0398,2026-06-18,Sud,2,100.51,32,Pulizie casa
+C0399,2026-08-05,Nord-Ovest,3,142.44,25,Pulizie casa
+C0400,2026-04-25,Sud,4,182.89,24,Pulizie casa
+C0401,2026-08-12,Centro,2,82.71,38,Pulizie casa
+C0402,2026-02-05,Nord-Est,8,,25,Assistenza informatica
+C0403,2026-02-14,Centro,1,34.9,217,Piccole riparazioni
+C0404,2026-05-20,Nord-Ovest,10,394.8,4,Lavanderia a domicilio
+C0405,2026-05-05,Nord-Ovest,3,534.43,7,Giardinaggio
+C0406,2026-06-01,Sud,2,108.75,150,Assistenza informatica
+C0407,2026-03-14,Isole,19,831.81,50,Giardinaggio
+C0408,2026-05-09,Nord-Est,3,124.36,171,Pulizie casa
+C0409,2026-07-31,Nord-Ovest,13,483.03,1,Lavanderia a domicilio
+C0410,2026-02-13,Nord-Ovest,8,458.26,9,Lavanderia a domicilio
+C0411,2026-04-24,Nord-Est,1,42.64,169,Assistenza informatica
+C0412,2026-05-09,Sud,6,300.14,236,Assistenza informatica
+C0413,2026-07-12,Isole,19,804.23,12,Giardinaggio
+C0414,2026-05-25,Centro,4,694.25,12,Piccole riparazioni
+C0415,2026-04-09,Nord-Ovest,23,1126.47,8,Pulizie casa
+C0416,2026-09-16,Centro,1,45.05,24,Pulizie casa
+C0417,2026-03-24,Nord-Ovest,25,1697.35,12,Pulizie casa
+C0418,2026-02-16,Sud,2,178.01,206,Giardinaggio
+C0419,2026-07-06,Nord-Est,2,85.8,36,Giardinaggio
+C0420,2026-03-02,Centro,8,967.96,57,Assistenza informatica
+C0421,2026-01-23,Nord-Ovest,6,358.37,249,Piccole riparazioni
+C0422,2026-01-14,Nord-Est,24,1287.93,4,Pulizie casa
+C0423,2026-03-12,Nord-Est,13,715.28,9,Pulizie casa
+C0424,2026-06-17,Nord-Est,12,359.48,12,Pulizie casa
+C0425,2026-12-22,Isole,1,63.12,7,Pulizie casa
+C0426,2026-03-01,Nord-Est,1,23.52,202,Lavanderia a domicilio
+C0427,2026-07-19,Isole,4,90.33,39,Lavanderia a domicilio
+C0428,2026-04-06,Isole,1,47.12,171,Giardinaggio
+C0429,2026-01-11,Nord-Ovest,23,1221.14,8,Pulizie casa
+C0430,2026-02-13,Nord-Est,5,322.75,282,Giardinaggio
+C0431,2026-10-23,Centro,2,280.48,31,Piccole riparazioni
+C0432,2026-04-12,Isole,1,45.46,252,Lavanderia a domicilio
+C0433,2026-06-04,Centro,3,76.49,161,Lavanderia a domicilio
+C0434,2026-05-07,Nord-Est,1,44.65,222,Giardinaggio
+C0435,2026-06-02,Nord-Ovest,15,834.66,8,Pulizie casa
+C0436,2026-07-26,Nord-Est,3,79.64,35,Lavanderia a domicilio
+C0437,2026-05-24,Isole,24,750.18,12,Pulizie casa
+C0438,2026-12-23,Nord-Ovest,1,59.86,8,Piccole riparazioni
+C0439,2026-05-24,Nord-Est,1,42.01,221,Pulizie casa
+C0440,2026-12-26,Nord-Ovest,1,65.39,3,Giardinaggio
+C0441,2026-03-03,Centro,1,29.73,160,Pulizie casa
+C0442,2026-05-16,Nord-Ovest,16,427.88,1,Pulizie casa
+C0443,2026-04-04,Nord-Ovest,5,168.82,164,Piccole riparazioni
+C0444,2026-05-14,Nord-Est,6,208.32,15,Giardinaggio
+C0445,2026-04-17,Nord-Ovest,5,285.24,17,Giardinaggio
+C0446,2026-01-31,Nord-Est,1,40.9,211,Piccole riparazioni
+C0447,2026-06-25,Nord-Est,9,1413.68,55,Piccole riparazioni
+C0448,2026-11-23,Isole,2,87.12,17,Assistenza informatica
+C0449,2026-02-23,Centro,19,1167.59,6,Pulizie casa
+C0450,2026-12-10,Sud,1,72.14,19,Piccole riparazioni
+C0451,2026-06-25,Centro,22,576.44,3,Lavanderia a domicilio
+C0452,2026-03-17,Nord-Ovest,7,1115.09,14,Giardinaggio
+C0453,2026-05-30,Nord-Est,2,65.05,125,Pulizie casa
+C0454,2026-05-24,Centro,19,809.87,3,Giardinaggio
+C0455,2026-07-30,Sud,5,225.7,8,Pulizie casa
+C0456,2026-07-02,Nord-Est,6,235.02,19,Giardinaggio
+C0457,2026-07-29,Sud,4,761.64,55,Piccole riparazioni
+C0458,2026-05-27,Nord-Est,9,235.76,31,Lavanderia a domicilio
+C0459,2026-02-02,Sud,6,226.22,216,Pulizie casa
+C0460,2026-11-26,Nord-Est,2,81.23,14,Pulizie casa
+C0461,2026-12-10,Nord-Est,1,50.77,5,Assistenza informatica
+C0462,2026-01-04,Nord-Ovest,27,1951.95,3,Piccole riparazioni
+C0463,2026-06-29,Sud,2,293.44,55,Giardinaggio
+C0464,2026-07-28,Nord-Est,2,104.91,27,Piccole riparazioni
+C0465,2026-11-20,Isole,3,182.03,20,Giardinaggio
+C0466,2026-01-11,Nord-Ovest,4,128.49,251,Lavanderia a domicilio
+C0467,2026-11-19,Centro,1,59.69,2,
+C0468,2026-01-02,Nord-Ovest,6,1088.98,35,Piccole riparazioni
+C0469,2026-07-14,Nord-Est,15,827.89,7,Pulizie casa
+C0470,2026-11-26,Centro,1,66.35,4,Piccole riparazioni
+C0471,2026-09-14,Nord-Ovest,1,32.14,19,Lavanderia a domicilio
+C0472,2026-07-30,Nord-Ovest,2,75.83,12,Lavanderia a domicilio
+C0473,2026-01-08,Sud,30,1388.35,7,Pulizie casa
+C0474,2026-04-26,Nord-Est,20,424.11,6,Lavanderia a domicilio
+C0475,2026-06-13,Nord-Est,2,92.28,40,Pulizie casa
+C0476,2026-08-04,Isole,3,90.32,17,Pulizie casa
+C0477,2026-03-21,Nord-Ovest,15,484.5,22,Piccole riparazioni
+C0478,2026-12-03,Nord-Ovest,1,93.71,14,Piccole riparazioni
+C0479,2026-12-27,Isole,1,23.34,4,Lavanderia a domicilio
+C0480,2026-03-26,Nord-Est,2,78.24,35,Giardinaggio
+C0481,2026-08-20,Centro,6,252.56,29,Pulizie casa
+C0482,2026-08-26,Sud,6,392.12,25,Giardinaggio
+C0483,2026-12-28,Centro,1,50.39,3,Assistenza informatica
+C0484,2026-05-12,Nord-Est,6,138.73,14,Lavanderia a domicilio
+C0485,2026-07-29,Sud,5,235.32,10,Pulizie casa
+C0486,2026-03-28,Nord-Ovest,9,353.53,16,Pulizie casa
+C0487,2026-06-21,Nord-Est,7,183.13,46,Lavanderia a domicilio
+C0488,2026-04-21,Nord-Ovest,4,128.16,34,Pulizie casa
+C0489,2026-12-10,Centro,1,33.91,15,Lavanderia a domicilio
+C0490,2026-11-25,Isole,1,27.56,6,Piccole riparazioni
+C0491,2026-03-24,Nord-Est,2,95.63,180,Piccole riparazioni
+C0492,2026-12-18,Sud,1,71.63,13,Piccole riparazioni
+C0493,2026-04-20,Centro,3,194.92,151,Piccole riparazioni
+C0494,2026-06-08,Nord-Ovest,4,200.51,47,
+C0495,2026-01-10,Nord-Est,1,37.5,275,Pulizie casa
+C0496,2026-12-01,Nord-Ovest,1,47.17,3,Giardinaggio
+C0497,2026-06-04,Nord-Est,2,67.78,17,Lavanderia a domicilio
+C0498,2026-11-26,Nord-Ovest,2,64.6,12,Pulizie casa
+C0499,2026-08-05,Nord-Ovest,4,189.85,24,Piccole riparazioni
+C0500,2026-12-23,Nord-Ovest,2,69.05,8,Giardinaggio

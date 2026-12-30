@@ -1,0 +1,501 @@
+id_cliente,zona,data_iscrizione,categoria_preferita,num_richieste,importo_totale,importo_medio,giorni_ultima_richiesta,anzianita_giorni,cluster,segmento
+C0001,Sud,2026-02-01,Assistenza informatica,5,246.84,49.37,268,333,1,A rischio
+C0002,Nord-Est,2026-04-12,Assistenza informatica,5,158.96,31.79,14,263,4,Occasionali
+C0003,Isole,2026-02-17,Piccole riparazioni,1,43.12,43.12,150,317,1,A rischio
+C0004,Nord-Ovest,2026-04-01,Giardinaggio,3,128.31,42.77,274,274,1,A rischio
+C0005,Centro,2026-02-22,Lavanderia a domicilio,17,858.32,50.49,6,312,0,Fedeli
+C0006,Nord-Est,2026-09-01,Pulizie casa,3,356.53,118.84,51,121,2,Alto valore
+C0007,Nord-Ovest,2026-03-27,Lavanderia a domicilio,1,29.78,29.78,214,279,1,A rischio
+C0008,Sud,2026-05-14,Pulizie casa,2,49.85,24.92,178,231,1,A rischio
+C0009,Nord-Est,2026-02-01,Non indicata,26,919.17,35.35,8,333,0,Fedeli
+C0010,Isole,2026-04-29,Pulizie casa,11,453.91,41.26,33,246,4,Occasionali
+C0011,Nord-Est,2026-05-23,Lavanderia a domicilio,3,101.16,33.72,36,222,4,Occasionali
+C0012,Centro,2026-09-19,Piccole riparazioni,1,119.39,119.39,38,103,2,Alto valore
+C0013,Isole,2026-11-28,Lavanderia a domicilio,2,30.66,15.33,20,33,3,Nuovi
+C0014,Centro,2026-03-04,Piccole riparazioni,2,80.14,40.07,277,302,1,A rischio
+C0015,Nord-Est,2026-07-07,Pulizie casa,5,188.9,37.78,49,177,4,Occasionali
+C0016,Nord-Ovest,2026-04-01,Piccole riparazioni,9,562.15,62.46,50,274,4,Occasionali
+C0017,Sud,2026-11-18,Pulizie casa,5,287.47,57.49,14,43,3,Nuovi
+C0018,Sud,2026-04-30,Pulizie casa,18,756.13,42.01,0,245,0,Fedeli
+C0019,Centro,2026-03-06,Lavanderia a domicilio,2,48.07,24.04,254,300,1,A rischio
+C0020,Nord-Ovest,2026-12-09,Lavanderia a domicilio,1,21.2,21.2,8,22,3,Nuovi
+C0021,Isole,2026-02-23,Pulizie casa,4,177.27,44.32,188,311,1,A rischio
+C0022,Nord-Est,2026-04-05,Pulizie casa,6,272.95,45.49,39,270,4,Occasionali
+C0023,Nord-Ovest,2026-01-12,Giardinaggio,12,1327.61,110.63,40,353,2,Alto valore
+C0024,Nord-Est,2026-08-02,Assistenza informatica,3,363.99,121.33,23,151,2,Alto valore
+C0025,Isole,2026-01-23,Pulizie casa,6,203.29,33.88,215,342,1,A rischio
+C0026,Nord-Ovest,2026-04-21,Pulizie casa,3,70.54,23.51,31,254,4,Occasionali
+C0027,Nord-Ovest,2026-03-09,Pulizie casa,4,131.63,32.91,29,297,4,Occasionali
+C0028,Sud,2026-01-05,Pulizie casa,24,1372.89,57.2,3,360,0,Fedeli
+C0029,Sud,2026-06-30,Pulizie casa,13,740.69,56.98,0,184,0,Fedeli
+C0030,Centro,2026-03-29,Piccole riparazioni,1,33.98,33.98,277,277,1,A rischio
+C0031,Nord-Ovest,2026-04-20,Giardinaggio,2,97.75,48.88,165,255,1,A rischio
+C0032,Nord-Ovest,2026-05-01,Piccole riparazioni,2,365.84,182.92,7,244,2,Alto valore
+C0033,Nord-Ovest,2026-05-06,Lavanderia a domicilio,4,184.32,46.08,36,239,4,Occasionali
+C0034,Nord-Ovest,2026-03-27,Non indicata,11,722.66,65.7,42,279,4,Occasionali
+C0035,Centro,2026-04-04,Assistenza informatica,2,140.69,70.34,13,271,4,Occasionali
+C0036,Nord-Ovest,2026-04-11,Giardinaggio,5,174.37,34.87,24,264,4,Occasionali
+C0037,Nord-Ovest,2026-01-17,Assistenza informatica,32,1626.99,50.84,0,348,0,Fedeli
+C0038,Sud,2026-06-30,Giardinaggio,3,188.83,62.94,35,184,4,Occasionali
+C0039,Nord-Est,2026-04-08,Assistenza informatica,10,492.15,49.22,21,267,4,Occasionali
+C0040,Nord-Ovest,2026-01-10,Lavanderia a domicilio,3,70.75,23.58,138,355,1,A rischio
+C0041,Sud,2026-03-22,Lavanderia a domicilio,11,267.91,24.36,45,284,4,Occasionali
+C0042,Centro,2026-03-24,Lavanderia a domicilio,2,53.68,26.84,140,282,1,A rischio
+C0043,Isole,2026-01-12,Piccole riparazioni,3,188.82,62.94,298,353,1,A rischio
+C0044,Nord-Est,2026-06-18,Pulizie casa,3,132.56,44.19,30,196,4,Occasionali
+C0045,Nord-Ovest,2026-06-11,Assistenza informatica,1,42.69,42.69,203,203,1,A rischio
+C0046,Nord-Ovest,2026-03-28,Giardinaggio,1,43.19,43.19,160,278,1,A rischio
+C0047,Sud,2026-10-01,Piccole riparazioni,3,155.0,51.67,30,91,4,Occasionali
+C0048,Nord-Ovest,2026-07-31,Piccole riparazioni,5,245.09,49.02,46,153,4,Occasionali
+C0049,Sud,2026-01-31,Piccole riparazioni,2,91.39,45.7,290,334,1,A rischio
+C0050,Sud,2026-05-15,Pulizie casa,20,1058.23,52.91,7,230,0,Fedeli
+C0051,Nord-Ovest,2026-09-26,Lavanderia a domicilio,2,42.73,21.36,42,96,4,Occasionali
+C0052,Centro,2026-06-26,Piccole riparazioni,10,534.11,53.41,11,188,0,Fedeli
+C0053,Nord-Ovest,2026-05-23,Piccole riparazioni,2,61.74,30.87,222,222,1,A rischio
+C0054,Nord-Est,2026-06-08,Giardinaggio,3,145.39,48.46,206,206,1,A rischio
+C0055,Centro,2026-04-16,Lavanderia a domicilio,2,57.48,28.74,146,259,1,A rischio
+C0056,Nord-Est,2026-01-07,Pulizie casa,1,40.06,40.06,161,358,1,A rischio
+C0057,Nord-Ovest,2026-03-23,Lavanderia a domicilio,8,175.88,21.98,35,283,4,Occasionali
+C0058,Centro,2026-11-18,Lavanderia a domicilio,4,87.17,21.79,7,43,3,Nuovi
+C0059,Centro,2026-02-22,Pulizie casa,13,581.41,44.72,0,312,0,Fedeli
+C0060,Centro,2026-04-19,Lavanderia a domicilio,26,1151.47,44.29,5,256,0,Fedeli
+C0061,Nord-Ovest,2026-02-26,Giardinaggio,3,143.96,47.99,240,308,1,A rischio
+C0062,Nord-Est,2026-03-08,Giardinaggio,14,563.5,40.25,29,298,0,Fedeli
+C0063,Centro,2026-12-09,Pulizie casa,1,47.29,47.29,9,22,3,Nuovi
+C0064,Sud,2026-02-14,Piccole riparazioni,1,70.85,70.85,253,320,1,A rischio
+C0065,Nord-Ovest,2026-11-18,Pulizie casa,1,37.35,37.35,18,43,3,Nuovi
+C0066,Isole,2026-12-16,Giardinaggio,2,54.31,27.16,5,15,3,Nuovi
+C0067,Isole,2026-12-03,Giardinaggio,1,59.74,59.74,12,28,3,Nuovi
+C0068,Nord-Est,2026-06-15,Lavanderia a domicilio,2,75.24,37.62,27,199,4,Occasionali
+C0069,Centro,2026-06-27,Giardinaggio,18,1183.2,65.73,12,187,0,Fedeli
+C0070,Nord-Est,2026-04-14,Piccole riparazioni,12,732.25,61.02,25,261,0,Fedeli
+C0071,Sud,2026-08-03,Piccole riparazioni,3,183.53,61.18,20,150,4,Occasionali
+C0072,Centro,2026-08-14,Pulizie casa,4,233.63,58.41,17,139,4,Occasionali
+C0073,Sud,2026-01-21,Assistenza informatica,2,84.9,42.45,307,344,1,A rischio
+C0074,Nord-Est,2026-08-16,Non indicata,2,94.08,47.04,37,137,4,Occasionali
+C0075,Nord-Est,2026-06-01,Lavanderia a domicilio,9,412.5,45.83,8,213,0,Fedeli
+C0076,Sud,2026-08-26,Piccole riparazioni,1,65.05,65.05,28,127,4,Occasionali
+C0077,Nord-Ovest,2026-03-25,Pulizie casa,8,366.91,45.86,44,281,4,Occasionali
+C0078,Nord-Ovest,2026-03-22,Piccole riparazioni,1,46.57,46.57,130,284,1,A rischio
+C0079,Sud,2026-12-14,Pulizie casa,1,23.68,23.68,13,17,3,Nuovi
+C0080,Nord-Ovest,2026-03-15,Piccole riparazioni,1,68.17,68.17,228,291,1,A rischio
+C0081,Sud,2026-04-21,Piccole riparazioni,3,129.38,43.13,254,254,1,A rischio
+C0082,Nord-Est,2026-03-14,Giardinaggio,6,345.03,57.5,16,292,4,Occasionali
+C0083,Centro,2026-05-15,Giardinaggio,3,123.02,41.01,230,230,1,A rischio
+C0084,Nord-Ovest,2026-08-02,Lavanderia a domicilio,11,333.45,30.31,7,151,0,Fedeli
+C0085,Sud,2026-01-15,Piccole riparazioni,25,1501.68,60.07,7,350,0,Fedeli
+C0086,Centro,2026-05-21,Giardinaggio,15,595.2,39.68,7,224,0,Fedeli
+C0087,Sud,2026-03-01,Pulizie casa,1,26.94,26.94,256,305,1,A rischio
+C0088,Nord-Ovest,2026-04-22,Pulizie casa,5,342.83,68.57,37,253,4,Occasionali
+C0089,Nord-Ovest,2026-05-31,Pulizie casa,12,510.08,42.51,8,214,0,Fedeli
+C0090,Nord-Est,2026-12-25,Piccole riparazioni,1,41.74,41.74,2,6,3,Nuovi
+C0091,Nord-Ovest,2026-05-22,Lavanderia a domicilio,17,477.88,28.11,3,223,0,Fedeli
+C0092,Sud,2026-02-10,Lavanderia a domicilio,2,52.61,26.3,141,324,1,A rischio
+C0093,Nord-Est,2026-05-09,Pulizie casa,6,190.33,31.72,32,236,4,Occasionali
+C0094,Sud,2026-06-12,Pulizie casa,5,309.54,61.91,31,202,4,Occasionali
+C0095,Isole,2026-09-26,Giardinaggio,2,87.14,43.57,34,96,4,Occasionali
+C0096,Centro,2026-11-27,Giardinaggio,1,47.54,47.54,8,34,3,Nuovi
+C0097,Nord-Est,2026-07-21,Pulizie casa,3,161.76,53.92,33,163,4,Occasionali
+C0098,Isole,2026-01-30,Pulizie casa,25,973.66,38.95,2,335,0,Fedeli
+C0099,Isole,2026-06-25,Lavanderia a domicilio,16,489.5,30.59,7,189,0,Fedeli
+C0100,Nord-Ovest,2026-01-24,Giardinaggio,1,144.84,144.84,37,341,2,Alto valore
+C0101,Sud,2026-07-22,Assistenza informatica,3,272.4,90.8,46,162,2,Alto valore
+C0102,Centro,2026-01-02,Assistenza informatica,2,98.58,49.29,194,363,1,A rischio
+C0103,Nord-Est,2026-08-13,Pulizie casa,5,244.86,48.97,49,140,4,Occasionali
+C0104,Sud,2026-08-19,Piccole riparazioni,4,731.23,182.81,36,134,2,Alto valore
+C0105,Centro,2026-06-03,Giardinaggio,2,60.29,30.14,177,211,1,A rischio
+C0106,Nord-Ovest,2026-03-11,Giardinaggio,3,141.06,47.02,152,295,1,A rischio
+C0107,Sud,2026-06-30,Lavanderia a domicilio,2,62.91,31.46,17,184,4,Occasionali
+C0108,Centro,2026-07-07,Piccole riparazioni,4,243.73,60.93,50,177,4,Occasionali
+C0109,Sud,2026-05-16,Lavanderia a domicilio,27,1140.64,42.25,12,229,0,Fedeli
+C0110,Centro,2026-07-06,Assistenza informatica,3,426.41,142.14,7,178,2,Alto valore
+C0111,Nord-Ovest,2026-09-18,Lavanderia a domicilio,3,109.41,36.47,47,104,4,Occasionali
+C0112,Centro,2026-06-16,Assistenza informatica,8,424.72,53.09,23,198,4,Occasionali
+C0113,Isole,2026-03-13,Assistenza informatica,8,293.97,36.75,47,293,4,Occasionali
+C0114,Isole,2026-11-23,Pulizie casa,1,25.06,25.06,12,38,3,Nuovi
+C0115,Centro,2026-02-09,Pulizie casa,13,539.69,41.51,2,325,0,Fedeli
+C0116,Sud,2026-04-15,Assistenza informatica,2,145.98,72.99,260,260,1,A rischio
+C0117,Isole,2026-03-03,Piccole riparazioni,1,63.36,63.36,303,303,1,A rischio
+C0118,Nord-Est,2026-01-25,Giardinaggio,3,104.39,34.8,196,340,1,A rischio
+C0119,Nord-Est,2026-04-15,Giardinaggio,5,236.51,47.3,20,260,4,Occasionali
+C0120,Nord-Ovest,2026-12-17,Piccole riparazioni,1,44.04,44.04,14,14,3,Nuovi
+C0121,Isole,2026-11-27,Giardinaggio,1,49.46,49.46,12,34,3,Nuovi
+C0122,Centro,2026-12-28,Pulizie casa,1,45.44,45.44,3,3,3,Nuovi
+C0123,Nord-Est,2026-02-24,Lavanderia a domicilio,21,721.79,34.37,10,310,0,Fedeli
+C0124,Nord-Ovest,2026-07-03,Assistenza informatica,8,379.86,47.48,37,181,4,Occasionali
+C0125,Nord-Ovest,2026-05-15,Lavanderia a domicilio,14,426.63,30.47,8,230,0,Fedeli
+C0126,Nord-Ovest,2026-12-12,Assistenza informatica,1,53.44,53.44,6,19,3,Nuovi
+C0127,Nord-Ovest,2026-04-27,Giardinaggio,4,147.79,36.95,25,248,4,Occasionali
+C0128,Sud,2026-05-05,Lavanderia a domicilio,21,525.15,25.01,6,240,0,Fedeli
+C0129,Nord-Ovest,2026-06-05,Piccole riparazioni,13,918.92,70.69,3,209,0,Fedeli
+C0130,Nord-Est,2026-11-19,Pulizie casa,1,45.87,45.87,15,42,3,Nuovi
+C0131,Centro,2026-01-31,Lavanderia a domicilio,20,932.87,46.64,4,334,0,Fedeli
+C0132,Nord-Est,2026-10-25,Pulizie casa,5,551.02,110.2,53,67,2,Alto valore
+C0133,Nord-Ovest,2026-12-08,Giardinaggio,1,34.38,34.38,10,23,3,Nuovi
+C0134,Nord-Ovest,2026-05-05,Piccole riparazioni,11,663.02,60.27,20,240,0,Fedeli
+C0135,Sud,2026-11-26,Pulizie casa,3,145.53,48.51,1,35,3,Nuovi
+C0136,Nord-Ovest,2026-01-05,Assistenza informatica,34,1347.71,39.64,3,360,0,Fedeli
+C0137,Nord-Ovest,2026-01-13,Giardinaggio,10,760.31,76.03,20,352,0,Fedeli
+C0138,Nord-Est,2026-12-20,Assistenza informatica,1,36.91,36.91,4,11,3,Nuovi
+C0139,Nord-Est,2026-04-20,Pulizie casa,1,33.91,33.91,255,255,1,A rischio
+C0140,Nord-Est,2026-02-25,Lavanderia a domicilio,24,902.99,37.62,11,309,0,Fedeli
+C0141,Nord-Ovest,2026-12-18,Assistenza informatica,1,43.4,43.4,13,13,3,Nuovi
+C0142,Nord-Ovest,2026-12-11,Pulizie casa,1,56.17,56.17,9,20,3,Nuovi
+C0143,Isole,2026-09-04,Piccole riparazioni,3,457.4,152.47,49,118,2,Alto valore
+C0144,Nord-Ovest,2026-12-06,Assistenza informatica,1,47.71,47.71,8,25,3,Nuovi
+C0145,Sud,2026-09-15,Pulizie casa,5,230.64,46.13,18,107,4,Occasionali
+C0146,Nord-Ovest,2026-06-10,Assistenza informatica,9,227.39,25.27,23,204,4,Occasionali
+C0147,Centro,2026-03-08,Assistenza informatica,10,297.56,29.76,21,298,4,Occasionali
+C0148,Nord-Ovest,2026-11-23,Piccole riparazioni,2,140.08,70.04,19,38,3,Nuovi
+C0149,Nord-Ovest,2026-05-29,Giardinaggio,9,362.55,40.28,28,216,4,Occasionali
+C0150,Nord-Est,2026-04-28,Piccole riparazioni,21,1116.79,53.18,2,247,0,Fedeli
+C0151,Nord-Ovest,2026-01-30,Piccole riparazioni,1,61.45,61.45,293,335,1,A rischio
+C0152,Nord-Ovest,2026-07-15,Assistenza informatica,5,1145.2,229.04,46,169,2,Alto valore
+C0153,Centro,2026-05-08,Assistenza informatica,27,797.12,29.52,0,237,0,Fedeli
+C0154,Sud,2026-12-24,Giardinaggio,1,59.43,59.43,7,7,3,Nuovi
+C0155,Sud,2026-02-05,Pulizie casa,22,819.81,37.26,10,329,0,Fedeli
+C0156,Nord-Ovest,2026-02-23,Piccole riparazioni,1,64.19,64.19,305,311,1,A rischio
+C0157,Sud,2026-07-14,Assistenza informatica,2,80.95,40.48,14,170,4,Occasionali
+C0158,Nord-Ovest,2026-06-08,Piccole riparazioni,4,140.35,35.09,206,206,1,A rischio
+C0159,Nord-Est,2026-04-06,Piccole riparazioni,1,56.07,56.07,269,269,1,A rischio
+C0160,Centro,2026-01-08,Piccole riparazioni,2,123.51,61.76,257,357,1,A rischio
+C0161,Centro,2026-03-17,Pulizie casa,18,1011.08,56.17,11,289,0,Fedeli
+C0162,Nord-Ovest,2026-06-19,Piccole riparazioni,5,721.02,144.2,39,195,2,Alto valore
+C0163,Nord-Est,2026-03-06,Assistenza informatica,12,678.7,56.56,20,300,0,Fedeli
+C0164,Nord-Est,2026-03-13,Piccole riparazioni,29,2387.86,82.34,6,293,0,Fedeli
+C0165,Nord-Est,2026-12-03,Pulizie casa,1,39.92,39.92,3,28,3,Nuovi
+C0166,Nord-Ovest,2026-07-17,Pulizie casa,2,72.96,36.48,42,167,4,Occasionali
+C0167,Sud,2026-04-09,Assistenza informatica,2,51.72,25.86,245,266,1,A rischio
+C0168,Centro,2026-01-10,Piccole riparazioni,4,206.19,51.55,220,355,1,A rischio
+C0169,Centro,2026-04-27,Piccole riparazioni,14,847.89,60.56,50,248,4,Occasionali
+C0170,Nord-Ovest,2026-09-09,Piccole riparazioni,3,449.73,149.91,33,113,2,Alto valore
+C0171,Centro,2026-06-12,Piccole riparazioni,4,186.04,46.51,45,202,4,Occasionali
+C0172,Nord-Ovest,2026-11-20,Pulizie casa,1,33.65,33.65,5,41,3,Nuovi
+C0173,Nord-Ovest,2026-09-28,Piccole riparazioni,1,41.63,41.63,45,94,4,Occasionali
+C0174,Centro,2026-06-17,Piccole riparazioni,1,177.14,177.14,49,197,2,Alto valore
+C0175,Isole,2026-03-10,Lavanderia a domicilio,17,423.75,24.93,1,296,0,Fedeli
+C0176,Nord-Ovest,2026-01-28,Pulizie casa,21,671.29,31.97,6,337,0,Fedeli
+C0177,Centro,2026-09-10,Piccole riparazioni,1,58.37,58.37,25,112,4,Occasionali
+C0178,Nord-Est,2026-04-23,Piccole riparazioni,6,608.69,101.45,48,252,2,Alto valore
+C0179,Nord-Ovest,2026-10-07,Assistenza informatica,4,378.54,94.64,14,85,2,Alto valore
+C0180,Centro,2026-01-21,Assistenza informatica,4,225.15,56.29,273,344,1,A rischio
+C0181,Nord-Est,2026-06-08,Assistenza informatica,3,234.74,78.25,28,206,2,Alto valore
+C0182,Nord-Ovest,2026-03-26,Assistenza informatica,6,1048.78,174.8,33,280,2,Alto valore
+C0183,Nord-Ovest,2026-11-18,Giardinaggio,2,66.9,33.45,18,43,3,Nuovi
+C0184,Nord-Ovest,2026-09-12,Giardinaggio,2,76.96,38.48,39,110,4,Occasionali
+C0185,Sud,2026-04-07,Assistenza informatica,2,98.58,49.29,215,268,1,A rischio
+C0186,Nord-Ovest,2026-06-09,Lavanderia a domicilio,2,45.33,22.66,205,205,1,A rischio
+C0187,Nord-Est,2026-08-06,Pulizie casa,2,75.43,37.72,17,147,4,Occasionali
+C0188,Centro,2026-04-09,Assistenza informatica,16,604.26,37.77,6,266,0,Fedeli
+C0189,Nord-Est,2026-02-09,Piccole riparazioni,1,55.82,55.82,141,325,1,A rischio
+C0190,Nord-Ovest,2026-04-24,Piccole riparazioni,4,178.53,44.63,43,251,4,Occasionali
+C0191,Nord-Ovest,2026-10-03,Giardinaggio,1,135.19,135.19,48,89,2,Alto valore
+C0192,Nord-Ovest,2026-04-23,Piccole riparazioni,6,433.75,72.29,42,252,4,Occasionali
+C0193,Nord-Est,2026-07-18,Piccole riparazioni,16,1556.9,97.31,5,166,0,Fedeli
+C0194,Nord-Est,2026-06-11,Lavanderia a domicilio,1,27.68,27.68,146,203,1,A rischio
+C0195,Nord-Ovest,2026-07-25,Giardinaggio,11,498.38,45.31,1,159,0,Fedeli
+C0196,Nord-Est,2026-01-26,Pulizie casa,31,776.44,25.05,6,339,0,Fedeli
+C0197,Nord-Est,2026-12-14,Piccole riparazioni,1,47.09,47.09,11,17,3,Nuovi
+C0198,Nord-Est,2026-03-14,Piccole riparazioni,2,124.43,62.22,160,292,1,A rischio
+C0199,Nord-Ovest,2026-07-30,Non indicata,4,88.81,22.2,39,154,4,Occasionali
+C0200,Centro,2026-06-05,Assistenza informatica,3,122.53,40.84,31,209,4,Occasionali
+C0201,Nord-Ovest,2026-05-21,Giardinaggio,3,121.35,40.45,224,224,1,A rischio
+C0202,Nord-Ovest,2026-06-17,Pulizie casa,2,161.8,80.9,39,197,2,Alto valore
+C0203,Nord-Est,2026-12-14,Pulizie casa,1,29.0,29.0,5,17,3,Nuovi
+C0204,Nord-Ovest,2026-05-06,Pulizie casa,15,793.15,52.88,5,239,0,Fedeli
+C0205,Sud,2026-06-02,Pulizie casa,15,809.33,53.96,9,212,0,Fedeli
+C0206,Sud,2026-05-01,Giardinaggio,9,527.22,58.58,44,244,4,Occasionali
+C0207,Nord-Est,2026-02-26,Pulizie casa,24,1214.52,50.6,10,308,0,Fedeli
+C0208,Nord-Ovest,2026-01-25,Piccole riparazioni,2,100.36,50.18,128,340,1,A rischio
+C0209,Nord-Ovest,2026-01-30,Giardinaggio,23,1037.09,45.09,11,335,0,Fedeli
+C0210,Nord-Est,2026-12-12,Piccole riparazioni,1,45.62,45.62,10,19,3,Nuovi
+C0211,Sud,2026-03-27,Giardinaggio,5,269.98,54.0,279,279,1,A rischio
+C0212,Centro,2026-12-15,Lavanderia a domicilio,1,55.05,55.05,12,16,3,Nuovi
+C0213,Centro,2026-07-14,Giardinaggio,3,142.62,47.54,40,170,4,Occasionali
+C0214,Nord-Est,2026-04-13,Giardinaggio,3,155.3,51.77,143,262,1,A rischio
+C0215,Isole,2026-03-29,Lavanderia a domicilio,2,62.33,31.16,151,277,1,A rischio
+C0216,Nord-Est,2026-01-14,Piccole riparazioni,3,113.2,37.73,137,351,1,A rischio
+C0217,Nord-Ovest,2026-05-29,Lavanderia a domicilio,22,839.24,38.15,2,216,0,Fedeli
+C0218,Sud,2026-07-09,Pulizie casa,11,410.96,37.36,8,175,0,Fedeli
+C0219,Nord-Est,2026-07-02,Piccole riparazioni,3,355.36,118.45,54,182,2,Alto valore
+C0220,Sud,2026-06-10,Piccole riparazioni,4,190.84,47.71,21,204,4,Occasionali
+C0221,Isole,2026-09-29,Non indicata,5,332.64,66.53,26,93,4,Occasionali
+C0222,Sud,2026-11-24,Giardinaggio,1,46.16,46.16,9,37,3,Nuovi
+C0223,Nord-Ovest,2026-06-10,Assistenza informatica,4,127.01,31.75,204,204,1,A rischio
+C0224,Nord-Est,2026-10-02,Piccole riparazioni,2,228.39,114.2,36,90,2,Alto valore
+C0225,Centro,2026-05-07,Piccole riparazioni,4,296.98,74.24,39,238,4,Occasionali
+C0226,Nord-Ovest,2026-05-07,Non indicata,2,210.03,105.02,39,238,2,Alto valore
+C0227,Centro,2026-01-10,Piccole riparazioni,25,1160.76,46.43,9,355,0,Fedeli
+C0228,Nord-Est,2026-12-04,Piccole riparazioni,3,148.58,49.53,9,27,3,Nuovi
+C0229,Isole,2026-12-22,Assistenza informatica,1,27.73,27.73,6,9,3,Nuovi
+C0230,Isole,2026-02-03,Pulizie casa,15,743.2,49.55,0,331,0,Fedeli
+C0231,Nord-Est,2026-05-24,Piccole riparazioni,12,1019.72,84.98,2,221,0,Fedeli
+C0232,Nord-Ovest,2026-07-29,Giardinaggio,4,130.14,32.53,44,155,4,Occasionali
+C0233,Sud,2026-04-03,Pulizie casa,6,610.41,101.74,8,272,2,Alto valore
+C0234,Nord-Est,2026-11-27,Assistenza informatica,1,71.38,71.38,4,34,3,Nuovi
+C0235,Centro,2026-02-03,Piccole riparazioni,7,1829.51,261.36,60,331,2,Alto valore
+C0236,Nord-Ovest,2026-05-02,Piccole riparazioni,1,27.22,27.22,212,243,1,A rischio
+C0237,Isole,2026-04-15,Pulizie casa,6,257.39,42.9,46,260,4,Occasionali
+C0238,Nord-Est,2026-05-01,Giardinaggio,1,41.67,41.67,129,244,1,A rischio
+C0239,Centro,2026-04-05,Pulizie casa,16,926.26,57.89,0,270,0,Fedeli
+C0240,Nord-Est,2026-06-17,Giardinaggio,18,1077.43,59.86,10,197,0,Fedeli
+C0241,Centro,2026-03-18,Pulizie casa,4,201.09,50.27,288,288,1,A rischio
+C0242,Nord-Ovest,2026-05-23,Pulizie casa,1,36.93,36.93,133,222,1,A rischio
+C0243,Sud,2026-08-31,Giardinaggio,2,94.53,47.26,47,122,4,Occasionali
+C0244,Centro,2026-11-20,Assistenza informatica,1,37.74,37.74,15,41,3,Nuovi
+C0245,Nord-Ovest,2026-12-20,Assistenza informatica,1,26.95,26.95,11,11,3,Nuovi
+C0246,Centro,2026-06-13,Pulizie casa,2,72.6,36.3,160,201,1,A rischio
+C0247,Centro,2026-11-26,Giardinaggio,3,159.37,53.12,12,35,3,Nuovi
+C0248,Centro,2026-04-21,Assistenza informatica,6,365.85,60.98,15,254,4,Occasionali
+C0249,Isole,2026-03-14,Non indicata,7,497.85,71.12,35,292,4,Occasionali
+C0250,Sud,2026-07-14,Assistenza informatica,2,94.8,47.4,31,170,4,Occasionali
+C0251,Isole,2026-02-02,Piccole riparazioni,2,126.72,63.36,281,332,1,A rischio
+C0252,Centro,2026-01-12,Giardinaggio,3,119.33,39.78,297,353,1,A rischio
+C0253,Nord-Ovest,2026-04-22,Piccole riparazioni,7,241.13,34.45,49,253,4,Occasionali
+C0254,Centro,2026-05-07,Giardinaggio,5,284.96,56.99,21,238,4,Occasionali
+C0255,Centro,2026-08-02,Pulizie casa,7,462.99,66.14,47,151,4,Occasionali
+C0256,Nord-Est,2026-05-17,Giardinaggio,1,44.89,44.89,228,228,1,A rischio
+C0257,Nord-Est,2026-03-21,Lavanderia a domicilio,2,44.64,22.32,188,285,1,A rischio
+C0258,Nord-Ovest,2026-01-14,Assistenza informatica,26,793.51,30.52,3,351,0,Fedeli
+C0259,Sud,2026-04-08,Assistenza informatica,19,1262.45,66.44,9,267,0,Fedeli
+C0260,Centro,2026-12-18,Pulizie casa,1,61.29,61.29,10,13,3,Nuovi
+C0261,Nord-Ovest,2026-07-17,Assistenza informatica,12,989.29,82.44,12,167,0,Fedeli
+C0262,Nord-Ovest,2026-05-23,Assistenza informatica,1,67.1,67.1,222,222,1,A rischio
+C0263,Sud,2026-07-20,Piccole riparazioni,3,174.13,58.04,12,164,4,Occasionali
+C0264,Nord-Est,2026-02-17,Lavanderia a domicilio,16,358.39,22.4,8,317,0,Fedeli
+C0265,Nord-Est,2026-01-20,Piccole riparazioni,7,1185.78,169.4,57,345,2,Alto valore
+C0266,Nord-Est,2026-05-30,Lavanderia a domicilio,20,611.09,30.55,11,215,0,Fedeli
+C0267,Nord-Ovest,2026-07-31,Piccole riparazioni,9,552.58,61.4,19,153,4,Occasionali
+C0268,Nord-Est,2026-01-02,Assistenza informatica,26,1510.09,58.08,1,363,0,Fedeli
+C0269,Sud,2026-06-13,Pulizie casa,11,672.56,61.14,6,201,0,Fedeli
+C0270,Sud,2026-01-02,Lavanderia a domicilio,33,1577.46,47.8,7,363,0,Fedeli
+C0271,Isole,2026-08-02,Non indicata,10,273.54,27.35,8,151,0,Fedeli
+C0272,Nord-Est,2026-06-20,Pulizie casa,15,1024.62,68.31,5,194,0,Fedeli
+C0273,Nord-Ovest,2026-01-19,Lavanderia a domicilio,21,671.78,31.99,5,346,0,Fedeli
+C0274,Centro,2026-11-27,Piccole riparazioni,2,65.38,32.69,12,34,3,Nuovi
+C0275,Nord-Ovest,2026-05-08,Assistenza informatica,3,184.17,61.39,220,237,1,A rischio
+C0276,Nord-Est,2026-09-14,Giardinaggio,2,95.58,47.79,34,108,4,Occasionali
+C0277,Sud,2026-08-28,Pulizie casa,5,199.06,39.81,48,125,4,Occasionali
+C0278,Nord-Est,2026-11-22,Assistenza informatica,1,34.64,34.64,14,39,3,Nuovi
+C0279,Nord-Ovest,2026-03-23,Giardinaggio,1,79.48,79.48,283,283,1,A rischio
+C0280,Isole,2026-04-26,Piccole riparazioni,1,49.14,49.14,170,249,1,A rischio
+C0281,Nord-Est,2026-05-09,Lavanderia a domicilio,18,470.04,26.11,0,236,0,Fedeli
+C0282,Nord-Est,2026-07-04,Piccole riparazioni,5,324.48,64.9,18,180,4,Occasionali
+C0283,Sud,2026-06-08,Assistenza informatica,5,314.39,62.88,22,206,4,Occasionali
+C0284,Sud,2026-04-04,Pulizie casa,4,104.22,26.06,26,271,4,Occasionali
+C0285,Centro,2026-12-24,Assistenza informatica,3,136.89,45.63,1,7,3,Nuovi
+C0286,Sud,2026-04-27,Piccole riparazioni,3,156.74,52.25,47,248,4,Occasionali
+C0287,Sud,2026-02-09,Lavanderia a domicilio,18,721.64,40.09,12,325,0,Fedeli
+C0288,Nord-Est,2026-05-28,Pulizie casa,4,175.54,43.88,25,217,4,Occasionali
+C0289,Nord-Est,2026-12-15,Giardinaggio,1,36.69,36.69,4,16,3,Nuovi
+C0290,Sud,2026-04-10,Pulizie casa,20,758.11,37.91,10,265,0,Fedeli
+C0291,Nord-Ovest,2026-04-20,Giardinaggio,1,35.5,35.5,255,255,1,A rischio
+C0292,Sud,2026-03-19,Pulizie casa,24,1104.96,46.04,4,287,0,Fedeli
+C0293,Nord-Ovest,2026-08-30,Pulizie casa,1,76.72,76.72,43,123,2,Alto valore
+C0294,Nord-Ovest,2026-02-20,Pulizie casa,22,1273.83,57.9,7,314,0,Fedeli
+C0295,Nord-Est,2026-01-21,Piccole riparazioni,5,303.63,60.73,312,344,1,A rischio
+C0296,Nord-Est,2026-09-01,Pulizie casa,4,409.64,102.41,51,121,2,Alto valore
+C0297,Nord-Est,2026-05-20,Assistenza informatica,4,507.37,126.84,29,225,2,Alto valore
+C0298,Nord-Est,2026-04-30,Piccole riparazioni,4,233.96,58.49,206,245,1,A rischio
+C0299,Nord-Est,2026-02-22,Piccole riparazioni,1,62.95,62.95,225,312,1,A rischio
+C0300,Nord-Ovest,2026-11-30,Giardinaggio,1,28.5,28.5,11,31,3,Nuovi
+C0301,Centro,2026-04-04,Piccole riparazioni,1,44.47,44.47,170,271,1,A rischio
+C0302,Centro,2026-04-10,Giardinaggio,14,932.84,66.63,0,265,0,Fedeli
+C0303,Nord-Ovest,2026-12-14,Lavanderia a domicilio,1,21.64,21.64,4,17,3,Nuovi
+C0304,Isole,2026-12-20,Lavanderia a domicilio,2,44.55,22.28,3,11,3,Nuovi
+C0305,Isole,2026-04-09,Lavanderia a domicilio,2,56.36,28.18,161,266,1,A rischio
+C0306,Nord-Est,2026-06-23,Giardinaggio,6,352.74,58.79,26,191,4,Occasionali
+C0307,Nord-Ovest,2026-07-25,Assistenza informatica,2,137.0,68.5,18,159,4,Occasionali
+C0308,Centro,2026-11-21,Giardinaggio,1,53.89,53.89,3,40,3,Nuovi
+C0309,Nord-Ovest,2026-06-24,Pulizie casa,7,183.06,26.15,26,190,4,Occasionali
+C0310,Nord-Est,2026-07-01,Pulizie casa,10,530.01,53.0,12,183,0,Fedeli
+C0311,Nord-Est,2026-09-06,Lavanderia a domicilio,5,135.28,27.06,24,116,4,Occasionali
+C0312,Isole,2026-05-10,Lavanderia a domicilio,1,24.91,24.91,18,235,4,Occasionali
+C0313,Nord-Ovest,2026-03-24,Piccole riparazioni,6,295.77,49.29,15,282,4,Occasionali
+C0314,Nord-Ovest,2026-08-08,Pulizie casa,7,435.96,62.28,48,145,4,Occasionali
+C0315,Centro,2026-04-28,Piccole riparazioni,5,333.5,66.7,21,247,4,Occasionali
+C0316,Nord-Ovest,2026-09-22,Assistenza informatica,3,147.87,49.29,30,100,4,Occasionali
+C0317,Nord-Ovest,2026-08-04,Pulizie casa,3,126.77,42.26,41,149,4,Occasionali
+C0318,Nord-Est,2026-04-23,Lavanderia a domicilio,3,89.94,29.98,252,252,1,A rischio
+C0319,Centro,2026-07-03,Piccole riparazioni,5,444.61,88.92,21,181,2,Alto valore
+C0320,Nord-Ovest,2026-04-20,Giardinaggio,5,655.9,131.18,26,255,2,Alto valore
+C0321,Centro,2026-05-10,Giardinaggio,11,1552.17,141.11,40,235,2,Alto valore
+C0322,Centro,2026-11-21,Pulizie casa,1,42.28,42.28,10,40,3,Nuovi
+C0323,Sud,2026-04-16,Pulizie casa,7,401.75,57.39,29,259,4,Occasionali
+C0324,Nord-Ovest,2026-12-05,Giardinaggio,2,119.93,59.96,15,26,3,Nuovi
+C0325,Sud,2026-05-06,Giardinaggio,1,39.33,39.33,164,239,1,A rischio
+C0326,Isole,2026-03-17,Lavanderia a domicilio,2,31.91,15.96,183,289,1,A rischio
+C0327,Nord-Ovest,2026-05-24,Pulizie casa,1,36.42,36.42,213,221,1,A rischio
+C0328,Centro,2026-12-22,Lavanderia a domicilio,1,29.98,29.98,3,9,3,Nuovi
+C0329,Isole,2026-12-26,Giardinaggio,1,60.43,60.43,5,5,3,Nuovi
+C0330,Nord-Ovest,2026-08-04,Giardinaggio,5,253.94,50.79,23,149,4,Occasionali
+C0331,Centro,2026-02-27,Pulizie casa,2,60.17,30.08,152,307,1,A rischio
+C0332,Sud,2026-08-10,Pulizie casa,4,225.56,56.39,17,143,4,Occasionali
+C0333,Nord-Est,2026-03-12,Assistenza informatica,1,41.84,41.84,289,294,1,A rischio
+C0334,Centro,2026-03-08,Assistenza informatica,1,44.03,44.03,154,298,1,A rischio
+C0335,Nord-Est,2026-07-20,Pulizie casa,16,707.0,44.19,9,164,0,Fedeli
+C0336,Nord-Ovest,2026-11-24,Piccole riparazioni,1,55.07,55.07,2,37,3,Nuovi
+C0337,Centro,2026-02-16,Lavanderia a domicilio,36,1648.44,45.79,11,318,0,Fedeli
+C0338,Centro,2026-05-07,Giardinaggio,1,60.91,60.91,139,238,1,A rischio
+C0339,Nord-Ovest,2026-06-27,Giardinaggio,12,800.68,66.72,9,187,0,Fedeli
+C0340,Nord-Ovest,2026-02-26,Assistenza informatica,2,307.44,153.72,32,308,2,Alto valore
+C0341,Centro,2026-04-02,Giardinaggio,15,605.97,40.4,3,273,0,Fedeli
+C0342,Nord-Ovest,2026-03-15,Pulizie casa,9,885.59,98.4,26,291,2,Alto valore
+C0343,Nord-Ovest,2026-01-04,Assistenza informatica,4,137.15,34.29,139,361,1,A rischio
+C0344,Centro,2026-11-23,Assistenza informatica,1,42.76,42.76,5,38,3,Nuovi
+C0345,Nord-Est,2026-05-14,Giardinaggio,2,75.07,37.53,147,231,1,A rischio
+C0346,Isole,2026-05-06,Pulizie casa,1,37.51,37.51,142,239,1,A rischio
+C0347,Nord-Est,2026-08-20,Piccole riparazioni,5,975.34,195.07,20,133,2,Alto valore
+C0348,Nord-Est,2026-08-04,Non indicata,6,190.61,31.77,43,149,4,Occasionali
+C0349,Nord-Ovest,2026-12-17,Pulizie casa,1,31.3,31.3,11,14,3,Nuovi
+C0350,Isole,2026-07-31,Pulizie casa,9,441.42,49.05,6,153,0,Fedeli
+C0351,Sud,2026-12-15,Assistenza informatica,2,79.26,39.63,2,16,3,Nuovi
+C0352,Nord-Ovest,2026-06-26,Pulizie casa,14,616.8,44.06,6,188,0,Fedeli
+C0353,Centro,2026-12-27,Pulizie casa,1,40.41,40.41,4,4,3,Nuovi
+C0354,Centro,2026-12-23,Piccole riparazioni,1,58.43,58.43,8,8,3,Nuovi
+C0355,Nord-Ovest,2026-05-02,Lavanderia a domicilio,6,140.35,23.39,34,243,4,Occasionali
+C0356,Centro,2026-11-21,Pulizie casa,1,35.75,35.75,20,40,3,Nuovi
+C0357,Nord-Ovest,2026-04-23,Pulizie casa,4,113.98,28.5,134,252,1,A rischio
+C0358,Sud,2026-05-30,Piccole riparazioni,1,53.74,53.74,137,215,1,A rischio
+C0359,Nord-Ovest,2026-12-05,Assistenza informatica,1,49.29,49.29,12,26,3,Nuovi
+C0360,Nord-Est,2026-12-26,Pulizie casa,1,34.02,34.02,5,5,3,Nuovi
+C0361,Nord-Ovest,2026-09-05,Assistenza informatica,4,558.54,139.64,24,117,2,Alto valore
+C0362,Nord-Est,2026-03-06,Giardinaggio,24,1221.04,50.88,6,300,0,Fedeli
+C0363,Nord-Est,2026-01-24,Pulizie casa,18,509.83,28.32,0,341,0,Fedeli
+C0364,Nord-Est,2026-04-04,Assistenza informatica,19,1390.03,73.16,7,271,0,Fedeli
+C0365,Nord-Ovest,2026-04-30,Giardinaggio,2,82.78,41.39,237,245,1,A rischio
+C0366,Nord-Ovest,2026-07-16,Giardinaggio,3,129.76,43.25,29,168,4,Occasionali
+C0367,Centro,2026-02-26,Piccole riparazioni,5,191.93,38.39,303,308,1,A rischio
+C0368,Nord-Ovest,2026-01-11,Giardinaggio,2,108.45,54.22,309,354,1,A rischio
+C0369,Nord-Ovest,2026-08-11,Giardinaggio,2,100.68,50.34,40,142,4,Occasionali
+C0370,Nord-Est,2026-05-25,Giardinaggio,7,938.85,134.12,51,220,2,Alto valore
+C0371,Nord-Ovest,2026-03-18,Giardinaggio,1,40.06,40.06,130,288,1,A rischio
+C0372,Nord-Ovest,2026-09-19,Pulizie casa,3,144.19,48.06,45,103,4,Occasionali
+C0373,Centro,2026-04-01,Piccole riparazioni,8,430.73,53.84,46,274,4,Occasionali
+C0374,Nord-Est,2026-07-28,Piccole riparazioni,1,55.01,55.01,22,156,4,Occasionali
+C0375,Centro,2026-07-30,Lavanderia a domicilio,14,325.15,23.22,8,154,0,Fedeli
+C0376,Sud,2026-03-19,Lavanderia a domicilio,28,1504.66,53.74,0,287,0,Fedeli
+C0377,Nord-Est,2026-07-18,Lavanderia a domicilio,5,329.9,65.98,5,166,4,Occasionali
+C0378,Sud,2026-04-18,Pulizie casa,14,582.1,41.58,33,257,0,Fedeli
+C0379,Centro,2026-06-13,Pulizie casa,7,285.64,40.81,35,201,4,Occasionali
+C0380,Isole,2026-06-10,Lavanderia a domicilio,3,97.29,32.43,204,204,1,A rischio
+C0381,Sud,2026-12-18,Pulizie casa,2,88.37,44.19,13,13,3,Nuovi
+C0382,Nord-Est,2026-05-24,Piccole riparazioni,5,672.77,134.55,34,221,2,Alto valore
+C0383,Centro,2026-03-27,Giardinaggio,1,52.11,52.11,129,279,1,A rischio
+C0384,Centro,2026-08-01,Piccole riparazioni,2,103.16,51.58,43,152,4,Occasionali
+C0385,Centro,2026-06-10,Lavanderia a domicilio,5,209.7,41.94,46,204,4,Occasionali
+C0386,Nord-Est,2026-08-08,Giardinaggio,5,878.86,175.77,24,145,2,Alto valore
+C0387,Sud,2026-06-02,Lavanderia a domicilio,2,69.71,34.85,212,212,1,A rischio
+C0388,Nord-Est,2026-08-25,Piccole riparazioni,2,278.65,139.32,22,128,2,Alto valore
+C0389,Sud,2026-07-04,Pulizie casa,10,453.01,45.3,10,180,0,Fedeli
+C0390,Nord-Est,2026-03-03,Piccole riparazioni,5,283.12,56.62,200,303,1,A rischio
+C0391,Sud,2026-12-19,Pulizie casa,1,52.34,52.34,12,12,3,Nuovi
+C0392,Nord-Est,2026-02-25,Pulizie casa,33,1560.38,47.28,11,309,0,Fedeli
+C0393,Nord-Ovest,2026-11-16,Pulizie casa,1,26.91,26.91,4,45,3,Nuovi
+C0394,Centro,2026-05-04,Lavanderia a domicilio,2,78.6,39.3,165,241,1,A rischio
+C0395,Nord-Ovest,2026-05-01,Lavanderia a domicilio,13,552.17,42.47,4,244,0,Fedeli
+C0396,Nord-Est,2026-05-02,Lavanderia a domicilio,7,170.15,24.31,29,243,4,Occasionali
+C0397,Sud,2026-03-29,Assistenza informatica,1,27.3,27.3,238,277,1,A rischio
+C0398,Sud,2026-06-18,Pulizie casa,2,100.51,50.26,32,196,4,Occasionali
+C0399,Nord-Ovest,2026-08-05,Pulizie casa,3,142.44,47.48,25,148,4,Occasionali
+C0400,Sud,2026-04-25,Pulizie casa,4,182.89,45.72,24,250,4,Occasionali
+C0401,Centro,2026-08-12,Pulizie casa,2,82.71,41.36,38,141,4,Occasionali
+C0402,Nord-Est,2026-02-05,Assistenza informatica,8,394.33,49.29,25,329,4,Occasionali
+C0403,Centro,2026-02-14,Piccole riparazioni,1,34.9,34.9,217,320,1,A rischio
+C0404,Nord-Ovest,2026-05-20,Lavanderia a domicilio,10,394.8,39.48,4,225,0,Fedeli
+C0405,Nord-Ovest,2026-05-05,Giardinaggio,3,534.43,178.14,7,240,2,Alto valore
+C0406,Sud,2026-06-01,Assistenza informatica,2,108.75,54.38,150,213,1,A rischio
+C0407,Isole,2026-03-14,Giardinaggio,19,831.81,43.78,50,292,0,Fedeli
+C0408,Nord-Est,2026-05-09,Pulizie casa,3,124.36,41.45,171,236,1,A rischio
+C0409,Nord-Ovest,2026-07-31,Lavanderia a domicilio,13,483.03,37.16,1,153,0,Fedeli
+C0410,Nord-Ovest,2026-02-13,Lavanderia a domicilio,8,458.26,57.28,9,321,0,Fedeli
+C0411,Nord-Est,2026-04-24,Assistenza informatica,1,42.64,42.64,169,251,1,A rischio
+C0412,Sud,2026-05-09,Assistenza informatica,6,300.14,50.02,236,236,1,A rischio
+C0413,Isole,2026-07-12,Giardinaggio,19,804.23,42.33,12,172,0,Fedeli
+C0414,Centro,2026-05-25,Piccole riparazioni,4,694.25,173.56,12,220,2,Alto valore
+C0415,Nord-Ovest,2026-04-09,Pulizie casa,23,1126.47,48.98,8,266,0,Fedeli
+C0416,Centro,2026-09-16,Pulizie casa,1,45.05,45.05,24,106,4,Occasionali
+C0417,Nord-Ovest,2026-03-24,Pulizie casa,25,1697.35,67.89,12,282,0,Fedeli
+C0418,Sud,2026-02-16,Giardinaggio,2,178.01,89.0,206,318,1,A rischio
+C0419,Nord-Est,2026-07-06,Giardinaggio,2,85.8,42.9,36,178,4,Occasionali
+C0420,Centro,2026-03-02,Assistenza informatica,8,967.96,121.0,57,304,2,Alto valore
+C0421,Nord-Ovest,2026-01-23,Piccole riparazioni,6,358.37,59.73,249,342,1,A rischio
+C0422,Nord-Est,2026-01-14,Pulizie casa,24,1287.93,53.66,4,351,0,Fedeli
+C0423,Nord-Est,2026-03-12,Pulizie casa,13,715.28,55.02,9,294,0,Fedeli
+C0424,Nord-Est,2026-06-17,Pulizie casa,12,359.48,29.96,12,197,0,Fedeli
+C0425,Isole,2026-12-22,Pulizie casa,1,63.12,63.12,7,9,3,Nuovi
+C0426,Nord-Est,2026-03-01,Lavanderia a domicilio,1,23.52,23.52,202,305,1,A rischio
+C0427,Isole,2026-07-19,Lavanderia a domicilio,4,90.33,22.58,39,165,4,Occasionali
+C0428,Isole,2026-04-06,Giardinaggio,1,47.12,47.12,171,269,1,A rischio
+C0429,Nord-Ovest,2026-01-11,Pulizie casa,23,1221.14,53.09,8,354,0,Fedeli
+C0430,Nord-Est,2026-02-13,Giardinaggio,5,322.75,64.55,282,321,1,A rischio
+C0431,Centro,2026-10-23,Piccole riparazioni,2,280.48,140.24,31,69,2,Alto valore
+C0432,Isole,2026-04-12,Lavanderia a domicilio,1,45.46,45.46,252,263,1,A rischio
+C0433,Centro,2026-06-04,Lavanderia a domicilio,3,76.49,25.5,161,210,1,A rischio
+C0434,Nord-Est,2026-05-07,Giardinaggio,1,44.65,44.65,222,238,1,A rischio
+C0435,Nord-Ovest,2026-06-02,Pulizie casa,15,834.66,55.64,8,212,0,Fedeli
+C0436,Nord-Est,2026-07-26,Lavanderia a domicilio,3,79.64,26.55,35,158,4,Occasionali
+C0437,Isole,2026-05-24,Pulizie casa,24,750.18,31.26,12,221,0,Fedeli
+C0438,Nord-Ovest,2026-12-23,Piccole riparazioni,1,59.86,59.86,8,8,3,Nuovi
+C0439,Nord-Est,2026-05-24,Pulizie casa,1,42.01,42.01,221,221,1,A rischio
+C0440,Nord-Ovest,2026-12-26,Giardinaggio,1,65.39,65.39,3,5,3,Nuovi
+C0441,Centro,2026-03-03,Pulizie casa,1,29.73,29.73,160,303,1,A rischio
+C0442,Nord-Ovest,2026-05-16,Pulizie casa,16,427.88,26.74,1,229,0,Fedeli
+C0443,Nord-Ovest,2026-04-04,Piccole riparazioni,5,168.82,33.76,164,271,1,A rischio
+C0444,Nord-Est,2026-05-14,Giardinaggio,6,208.32,34.72,15,231,4,Occasionali
+C0445,Nord-Ovest,2026-04-17,Giardinaggio,5,285.24,57.05,17,258,4,Occasionali
+C0446,Nord-Est,2026-01-31,Piccole riparazioni,1,40.9,40.9,211,334,1,A rischio
+C0447,Nord-Est,2026-06-25,Piccole riparazioni,9,1413.68,157.08,55,189,2,Alto valore
+C0448,Isole,2026-11-23,Assistenza informatica,2,87.12,43.56,17,38,3,Nuovi
+C0449,Centro,2026-02-23,Pulizie casa,19,1167.59,61.45,6,311,0,Fedeli
+C0450,Sud,2026-12-10,Piccole riparazioni,1,72.14,72.14,19,21,3,Nuovi
+C0451,Centro,2026-06-25,Lavanderia a domicilio,22,576.44,26.2,3,189,0,Fedeli
+C0452,Nord-Ovest,2026-03-17,Giardinaggio,7,1115.09,159.3,14,289,2,Alto valore
+C0453,Nord-Est,2026-05-30,Pulizie casa,2,65.05,32.52,125,215,1,A rischio
+C0454,Centro,2026-05-24,Giardinaggio,19,809.87,42.62,3,221,0,Fedeli
+C0455,Sud,2026-07-30,Pulizie casa,5,225.7,45.14,8,154,4,Occasionali
+C0456,Nord-Est,2026-07-02,Giardinaggio,6,235.02,39.17,19,182,4,Occasionali
+C0457,Sud,2026-07-29,Piccole riparazioni,4,761.64,190.41,55,155,2,Alto valore
+C0458,Nord-Est,2026-05-27,Lavanderia a domicilio,9,235.76,26.2,31,218,4,Occasionali
+C0459,Sud,2026-02-02,Pulizie casa,6,226.22,37.7,216,332,1,A rischio
+C0460,Nord-Est,2026-11-26,Pulizie casa,2,81.23,40.62,14,35,3,Nuovi
+C0461,Nord-Est,2026-12-10,Assistenza informatica,1,50.77,50.77,5,21,3,Nuovi
+C0462,Nord-Ovest,2026-01-04,Piccole riparazioni,27,1951.95,72.29,3,361,0,Fedeli
+C0463,Sud,2026-06-29,Giardinaggio,2,293.44,146.72,55,185,2,Alto valore
+C0464,Nord-Est,2026-07-28,Piccole riparazioni,2,104.91,52.46,27,156,4,Occasionali
+C0465,Isole,2026-11-20,Giardinaggio,3,182.03,60.68,20,41,3,Nuovi
+C0466,Nord-Ovest,2026-01-11,Lavanderia a domicilio,4,128.49,32.12,251,354,1,A rischio
+C0467,Centro,2026-11-19,Non indicata,1,59.69,59.69,2,42,3,Nuovi
+C0468,Nord-Ovest,2026-01-02,Piccole riparazioni,6,1088.98,181.5,35,363,2,Alto valore
+C0469,Nord-Est,2026-07-14,Pulizie casa,15,827.89,55.19,7,170,0,Fedeli
+C0470,Centro,2026-11-26,Piccole riparazioni,1,66.35,66.35,4,35,3,Nuovi
+C0471,Nord-Ovest,2026-09-14,Lavanderia a domicilio,1,32.14,32.14,19,108,4,Occasionali
+C0472,Nord-Ovest,2026-07-30,Lavanderia a domicilio,2,75.83,37.92,12,154,4,Occasionali
+C0473,Sud,2026-01-08,Pulizie casa,30,1388.35,46.28,7,357,0,Fedeli
+C0474,Nord-Est,2026-04-26,Lavanderia a domicilio,20,424.11,21.21,6,249,0,Fedeli
+C0475,Nord-Est,2026-06-13,Pulizie casa,2,92.28,46.14,40,201,4,Occasionali
+C0476,Isole,2026-08-04,Pulizie casa,3,90.32,30.11,17,149,4,Occasionali
+C0477,Nord-Ovest,2026-03-21,Piccole riparazioni,15,484.5,32.3,22,285,0,Fedeli
+C0478,Nord-Ovest,2026-12-03,Piccole riparazioni,1,93.71,93.71,14,28,3,Nuovi
+C0479,Isole,2026-12-27,Lavanderia a domicilio,1,23.34,23.34,4,4,3,Nuovi
+C0480,Nord-Est,2026-03-26,Giardinaggio,2,78.24,39.12,35,280,4,Occasionali
+C0481,Centro,2026-08-20,Pulizie casa,6,252.56,42.09,29,133,4,Occasionali
+C0482,Sud,2026-08-26,Giardinaggio,6,392.12,65.35,25,127,4,Occasionali
+C0483,Centro,2026-12-28,Assistenza informatica,1,50.39,50.39,3,3,3,Nuovi
+C0484,Nord-Est,2026-05-12,Lavanderia a domicilio,6,138.73,23.12,14,233,4,Occasionali
+C0485,Sud,2026-07-29,Pulizie casa,5,235.32,47.06,10,155,4,Occasionali
+C0486,Nord-Ovest,2026-03-28,Pulizie casa,9,353.53,39.28,16,278,4,Occasionali
+C0487,Nord-Est,2026-06-21,Lavanderia a domicilio,7,183.13,26.16,46,193,4,Occasionali
+C0488,Nord-Ovest,2026-04-21,Pulizie casa,4,128.16,32.04,34,254,4,Occasionali
+C0489,Centro,2026-12-10,Lavanderia a domicilio,1,33.91,33.91,15,21,3,Nuovi
+C0490,Isole,2026-11-25,Piccole riparazioni,1,27.56,27.56,6,36,3,Nuovi
+C0491,Nord-Est,2026-03-24,Piccole riparazioni,2,95.63,47.82,180,282,1,A rischio
+C0492,Sud,2026-12-18,Piccole riparazioni,1,71.63,71.63,13,13,3,Nuovi
+C0493,Centro,2026-04-20,Piccole riparazioni,3,194.92,64.97,151,255,1,A rischio
+C0494,Nord-Ovest,2026-06-08,Non indicata,4,200.51,50.13,47,206,4,Occasionali
+C0495,Nord-Est,2026-01-10,Pulizie casa,1,37.5,37.5,275,355,1,A rischio
+C0496,Nord-Ovest,2026-12-01,Giardinaggio,1,47.17,47.17,3,30,3,Nuovi
+C0497,Nord-Est,2026-06-04,Lavanderia a domicilio,2,67.78,33.89,17,210,4,Occasionali
+C0498,Nord-Ovest,2026-11-26,Pulizie casa,2,64.6,32.3,12,35,3,Nuovi
+C0499,Nord-Ovest,2026-08-05,Piccole riparazioni,4,189.85,47.46,24,148,4,Occasionali
+C0500,Nord-Ovest,2026-12-23,Giardinaggio,2,69.05,34.52,8,8,3,Nuovi
