@@ -53,8 +53,7 @@ segmentazione-clienti-kmeans/
 │   ├── confronto_configurazioni.csv  Confronto tra k = 3, 4, 5
 │   ├── metodo_gomito.png       Grafico del metodo del gomito
 │   ├── silhouette.png          Grafico dell'indice di silhouette
-│   ├── riepilogo_analisi.txt   Riepilogo testuale di tutta l'analisi
-│   └── screenshot_dashboard/   Schermate della dashboard (per il report)
+│   └── riepilogo_analisi.txt   Riepilogo testuale di tutta l'analisi
 └── models/
     └── modello_segmentazione.joblib  Pipeline addestrata, usata dalla dashboard
 ```
